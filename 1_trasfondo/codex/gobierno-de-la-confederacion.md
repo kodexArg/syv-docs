@@ -14,6 +14,7 @@ related:
 - '[[1_trasfondo/facciones/iglesia-de-darsena/inquisicion|inquisicion]]'
 - '[[1_trasfondo/facciones/iglesia-de-darsena/iglesia|iglesia]]'
 - '[[1_trasfondo/facciones/fuerzas-armadas/fuerzas-armadas|fuerzas-armadas]]'
+- '[[1_trasfondo/codex/uberismo|uberismo]]'
 tags: []
 title: Gobierno de la Confederación
 ---
@@ -54,4 +55,4 @@ Esa es la ironía final del Ministerio de la Concordia: se creó para coser lo q
 
 La Concordia fracasa, y ese fracaso tiene cuerpo. No hay dos formas de decirlo: la calidad de vida no se iguala entre ciudades, y la brecha no es un accidente climático ni geográfico, es la sombra directa de cinco gabinetes autónomos tirando cada uno para su lado sin nada que los frene. En San Luis la esperanza de vida ronda los treinta y cinco años. En Dársena, a la misma hora, un barrio de alta sociedad discute qué vino sirve con el pescado. Ambas cosas ocurren bajo la misma Constitución, bajo el mismo Emperador que no se llama Emperador, bajo el mismo Sínodo que firma Concordancias que nadie honra.
 
-Ahí está el peso moral de toda esta arquitectura burocrática: no es un vicio administrativo, es la evidencia de que el Matrimonio Indisoluble entre Cruz y Espada nunca prometió repartir por igual lo que conquista.
+Ahí está el peso moral de toda esta arquitectura burocrática: no es un vicio administrativo, es la evidencia de que el Matrimonio Indisoluble entre Cruz y Espada nunca prometió repartir por igual lo que conquista. Ni siquiera el [[1_trasfondo/codex/uberismo|uberismo]], que obliga a la casta a un segundo oficio, alcanza a cerrar esa brecha.

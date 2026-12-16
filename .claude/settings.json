@@ -19,5 +19,40 @@
     "codebase-cmp",
     "codebase-memory",
     "codebase-memory-mcp"
-  ]
+  ],
+  "permissions": {
+    "allow": [
+      "mcp__obsidian-syv__get_backlinks",
+      "mcp__obsidian-syv__get_outgoing_links",
+      "mcp__obsidian-syv__search_vault_smart",
+      "mcp__obsidian-syv__search_vault_simple",
+      "mcp__obsidian-syv__search_vault",
+      "mcp__obsidian-syv__get_vault_file",
+      "mcp__obsidian-syv__get_vault_file_partial",
+      "mcp__obsidian-syv__get_note_outline",
+      "mcp__obsidian-syv__get_note_property",
+      "mcp__obsidian-syv__list_vault_files",
+      "mcp__obsidian-syv__list_tags",
+      "mcp__obsidian-syv__get_files_by_tag",
+      "mcp__obsidian-syv__list_property_values",
+      "mcp__obsidian-syv__execute_dataview_query",
+      "mcp__obsidian-syv__get_server_info",
+      "mcp__obsidian-syv__show_file_in_obsidian",
+      "mcp__obsidian-syv__get_active_file",
+      "mcp__obsidian-syv__get_recent_files"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/_tools/ensure_obsidian.py\"",
+            "timeout": 40
+          }
+        ]
+      }
+    ]
+  }
 }
