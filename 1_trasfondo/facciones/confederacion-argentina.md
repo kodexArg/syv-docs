@@ -24,6 +24,7 @@ related:
 - '[[2_atlas/ciudades/darsena/darsena|darsena]]'
 - '[[2_atlas/ciudades/fuerte-san-martin/fuerte-san-martin|fuerte-san-martin]]'
 - '[[2_atlas/vestimenta|vestimenta]]'
+- '[[1_trasfondo/codex/uberismo|uberismo]]'
 tags: []
 title: Confederación Argentina
 ---
@@ -55,7 +56,7 @@ Si la franja tiene un pulso comercial que la conecte con lo que hay más allá d
 
 La Confederación entera no pasa de los **cincuenta y pico millones** de almas, pero su aparato agropecuario está **deliberadamente dimensionado para cien millones**. No es un error de cálculo: es una política. El sistema sojero-ganadero del corazón continental —[[2_atlas/ciudades/cordoba/cordoba|Córdoba]] y su cinturón, la Nueva Pampa de [[2_atlas/ciudades/fuerte-san-martin/fuerte-san-martin|Fuerte San Martín]], los oasis de [[2_atlas/ciudades/mendoza/mendoza|Mendoza]]— produce como si tuviera que alimentar el doble de las bocas que realmente sacia.
 
-Esa diferencia entre la **capacidad de diseño (cien millones)** y la **población confederada real que se sienta a la mesa (cincuenta y pico)** no se desperdicia: **es el excedente exportable**. La franja saca varias toneladas de alimento hacia afuera, y ese volumen de exportación es, por definición, lo que sobra tras alimentar a la Confederación. El canal de salida es [[2_atlas/ciudades/fuerte-san-martin/fuerte-san-martin|Fuerte San Martín]], nudo aéreo y granero de la franja, de donde parten las rutas de carga —FSM–[[2_atlas/ciudades/cordoba/cordoba|Córdoba]], FSM–[[2_atlas/ciudades/darsena/darsena|Dársena]], FSM–[[2_atlas/ciudades/mendoza/mendoza|Mendoza]]— que reparten el grano y la carne puertas adentro y despachan el sobrante puertas afuera.
+Esa diferencia entre la **capacidad de diseño (cien millones)** y la **población confederada real que se sienta a la mesa (cincuenta y pico)** no se desperdicia: **es el excedente exportable**. La franja saca varias toneladas de alimento hacia afuera, y ese volumen de exportación es, por definición, lo que sobra tras alimentar a la Confederación. El canal de salida es [[2_atlas/ciudades/fuerte-san-martin/fuerte-san-martin|Fuerte San Martín]], nudo aéreo y granero de la franja, de donde parten las rutas de carga —FSM–[[2_atlas/ciudades/cordoba/cordoba|Córdoba]], FSM–[[2_atlas/ciudades/darsena/darsena|Dársena]], FSM–[[2_atlas/ciudades/mendoza/mendoza|Mendoza]]— que reparten el grano y la carne puertas adentro y despachan el sobrante puertas afuera. Las manos que levantan esas cosechas en las fincas estatales de Córdoba son cuadrillas organizadas bajo el [[1_trasfondo/codex/uberismo|uberismo]].
 
 ### La fibra: el cáñamo viste a la franja
 

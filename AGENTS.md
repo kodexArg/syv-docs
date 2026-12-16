@@ -113,11 +113,29 @@ Authority: `[[glosario-de-tags]]` and `[[guia-de-metadatos]]`.
 
 ## Obsidian MCP surface — `obsidian-syv` (OPTIONAL)
 
-Not required. Use only for live Obsidian UI / graph cascade when that server is
-actually connected. Corpus content work stays on the filesystem.
+Not required. Use it for graph queries (backlinks, outgoing links), semantic
+search and live Obsidian UI, only when the server is connected. Corpus writes
+stay on the filesystem.
 
-- **Read/UI**: `vault_read`, `vault_list`, `vault_get_document_map`, `search_simple`,
-  `search_query` (JsonLogic), `tag_list`, `open_file`, `command_list`,
-  `command_execute`, `active_file_get_path`, `periodic_note_get_path`
-- **Write/mutate**: prefer filesystem edits in this repo; Obsidian write tools only
-  if the user explicitly asks for the live-app path.
+- **Server**: the vault plugin *MCP Connector* (`mcp-tools-istefox`), streamable
+  HTTP at `http://127.0.0.1:27200/mcp`. It runs **only while Obsidian has this
+  folder open as a vault** (`/home/kodex/Dev/syv-docs`, with community plugins on).
+  Two launchers keep it up: `~/.local/bin/kdx-session-apps` at Hyprland login
+  (Sid), and the repo's SessionStart hook `_tools/ensure_obsidian.py`, which opens
+  Obsidian (workspace 9, silent) when port 27200 is down and waits for it. On a cold
+  start the server may show as failed for a few seconds, then connects; the tools
+  are deferred, so load them with `ToolSearch` ("obsidian-syv").
+- **Client**: registered in Claude Code at **local scope** (`claude mcp get
+  obsidian-syv`); the bearer token lives in the plugin's `data.json`, which is
+  gitignored together with `embeddings/`. Never commit or paste it.
+- **Index**: semantic search uses `multilingual-e5-base` (the plugin's 60 MB
+  quantized build), live mode, every corpus note. Its ranking is **weak**: short
+  generic chunks ("Aspecto", READMEs) outrank the right note. Never rely on
+  `search_vault_smart` alone; find notes with `search_vault_simple` or `Grep`,
+  then walk the graph with `get_backlinks` / `get_outgoing_links`, which are exact.
+- **Read/graph**: `get_backlinks`, `get_outgoing_links`, `search_vault_smart`,
+  `search_vault_simple`, `search_vault`, `get_vault_file`, `get_note_outline`,
+  `list_vault_files`, `list_tags`, `get_files_by_tag`, `list_property_values`,
+  `execute_dataview_query`, `show_file_in_obsidian`.
+- **Write/mutate** (`create_*`, `patch_*`, `append_*`, `delete_*`,
+  `execute_obsidian_command`): only if the user explicitly asks for the live-app path.
