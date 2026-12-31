@@ -238,7 +238,7 @@ La proclamación incluía:
 - **Persecución eterna de cualquier intento de recreación de sistemas IA**
 - **Establecimiento de la [[1_trasfondo/facciones/iglesia-de-darsena/inquisicion|Santa Inquisición Argentina]] como ejecutora del [[1_trasfondo/codex/anatema-mecanico|Anatema]]**
 
-La Iglesia Católica, reconfigurada por el dolor y reunificada bajo el liderazgo del [[3_personajes/principales/monseñor-miguel|Arzobispo Miguel de Córdoba]] (que se convertiría en el primer Papa post-Anatema), brindó legitimidad espiritual.
+La Iglesia Católica, reconfigurada por el dolor y reunificada bajo el liderazgo del [[3_personajes/principales/monseñor-miguel|Arzobispo Miguel de Córdoba]], brindó legitimidad espiritual.
 
 El [[1_trasfondo/facciones/fuerzas-armadas/fuerzas-armadas|Ejército Argentino]], comandado por el General [[3_personajes/principales/videla-iv|Videla II]], aportó la fuerza para implementarla.
 

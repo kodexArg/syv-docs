@@ -120,7 +120,7 @@ Estanislao no confía en Monseñor Miguel (a nadie le confía), pero tampoco osa
 **La Brecha en el Archivo Secreto**: Estanislao descubrió hace años que el Archivo Secreto bajo la Basílica contiene documentos que contradicen la narrativa oficial del Anatema Mecánico. En particular:
 - Registros que sugieren que la Iglesia, en los años 2070s-2120s, **activamente preservaba** conocimiento y tecnología prohibida
 - Documentos sobre cómo se negoció con los QIA durante el período 2048-2061
-- Referencias a que Monseñor Miguel aparentemente llegó a Dársena en 2080 con... "recomendaciones papales de una autoridad anterior", lo que sugiere que su poder no fue ganado por mérito, sino asignado
+- Referencias a que Monseñor Miguel llegó a Dársena en 2080, para hacerse cargo de la Inquisición, con... "recomendaciones papales de una autoridad anterior", lo que sugiere que su poder no fue ganado por mérito, sino asignado
 
 Estanislao ha guardado estos secretos celosamente. Publicarlos destruiría la legitimidad de la Iglesia completa (qué Dios permitiría que su representante fuera tan corrupto). Así que está atrapado: sabe la verdad, pero no puede actuar sobre ella sin destruir todo.
 

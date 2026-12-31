@@ -56,7 +56,7 @@ Su propósito público es proteger a la Iglesia y al pueblo de las amenazas demo
 Monseñor Miguel lidera la Santa Inquisición Argentina desde muchísimo antes de 2150. Nadie sabe decir desde cuándo. Atiende sus asuntos en una habitación espartana y gris, sentado en un trono de piedra frente a un escritorio también de piedra, iluminado únicamente por la luz de velas. No hay rastro de tecnología ni electricidad cerca de él. Su presencia es sinónimo de juicio final para los acusados de herejía o posesión.
 <!-- /📖 -->
 <!-- 🔐 (Conocimiento Especializado) -->
-La historia de Monseñor Miguel ha sido intencionadamente eliminada. Lo que se conoce de él se basa en leyendas fragmentadas y rumores susurrados. Se sabe que su nombre real es Miguel y que proviene del otro lado del continente, pero incluso esto es incierto. Los archivos de la Iglesia anteriores a su llegada han desaparecido misteriosamente.
+La historia de Monseñor Miguel ha sido intencionadamente eliminada. Lo que se conoce de él se basa en leyendas fragmentadas y rumores susurrados. Se sabe que su nombre real es Miguel y que proviene del otro lado del continente, pero incluso esto es incierto. Llegó a Dársena en 2080 para hacerse cargo de la Inquisición, y la maneja desde entonces. Los archivos de la Iglesia anteriores a su llegada han desaparecido misteriosamente.
 <!-- /🔐 -->
 <!-- 🔐☠️ (Secreto Mortal) -->
 Aquellos que han investigado demasiado profundamente sobre el pasado de Monseñor Miguel tienden a desaparecer o a sufrir "accidentes". Algunos teólogos heréticos susurran que no es completamente humano, que algo cambió en él hace mucho tiempo. Su rechazo absoluto a cualquier forma de tecnología, incluso la electricidad —rechazando incluso los Nodos de iluminación que alimentan el resto del Vaticano— sugiere un conocimiento o experiencia que trasciende lo mundano. ¿Es un santo que alcanzó un estado superior capaz de operar sin dependencia tecnológica? ¿O algo mucho más oscuro que se esconde detrás de la autoridad de la Iglesia? ¿Conocimiento de cómo las máquinas pueden penetrar la mente?
@@ -65,7 +65,7 @@ Aquellos que han investigado demasiado profundamente sobre el pasado de Monseño
 
 - **Santa Inquisición Argentina**: Lidera la organización con autoridad absoluta; a través de ella, es el Juez de facto de la Confederación
 - **[[3_personajes/principales/videla-iv|Videla IV]]**: El Emperador manda sobre las Fuerzas y toda función pública; Monseñor Miguel manda sobre casi toda la justicia. No hay institución que los ponga en la misma sala — su equilibrio es tácito, no protocolar
-- **[[3_personajes/principales/videla-iv|Videla III, el Religioso]]**: Su amigo. Cuando Videla III gobernaba Córdoba, Miguel ya manejaba la Inquisición
+- **[[3_personajes/principales/videla-iv|Videla III, el Religioso]]**: Su amigo. Miguel ya manejaba la Inquisición cuando Videla III tomó Córdoba, hacia 2090, con 18 años
 - **[[3_personajes/principales/sumo-pontifice|Sumo Pontífice]]**: La cara pública que el pueblo confunde con la autoridad real de la Iglesia; Monseñor Miguel deja correr esa confusión porque lo esconde
 - **Los Acusados**: Cada juicio es una manifestación de su voluntad inexorable
 - **[[3_personajes/principales/madre-superiora-maria|Madre Superiora María]]**: Directora del Faro, Campeona de la Iglesia; ejecuta casos bajo su autoridad y dirige la Inquisición con mano de hierro propia
