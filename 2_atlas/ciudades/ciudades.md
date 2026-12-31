@@ -15,3 +15,7 @@ Aquí se cartografían las urbes que resisten la inundación perpetua: muros que
 - [[2_atlas/ciudades/mendoza/mendoza|mendoza]] — potencia cuyana que controla el agua de los Andes
 - [[2_atlas/ciudades/san-luis/san-luis|san-luis]] — ciudad intermedia del corredor interior
 - [[2_atlas/ciudades/fuerte-san-martin/fuerte-san-martin|fuerte-san-martin]] — bastión fronterizo en el norte
+
+## Fuera de la Confederación
+
+- [[2_atlas/ciudades/bahia-blanca/bahia-blanca|bahia-blanca]] — ciudad-puerto del sur, disputada en la batalla de 2168

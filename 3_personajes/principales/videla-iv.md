@@ -17,6 +17,7 @@ related:
   - "[[3_personajes/principales/teniente-coronel-gobernador|teniente-coronel-gobernador]]"
   - "[[3_personajes/principales/monseñor-miguel|monseñor-miguel]]"
   - "[[3_personajes/principales/damian-diconte|damian-diconte]]"
+  - "[[1_trasfondo/hitos/2168-la-zanja-de-alsina|2168-la-zanja-de-alsina]]"
 spoilers:
   - "La conspiración del Teniente Coronel Gobernador que opera potencialmente sin su conocimiento completo en Córdoba."
 tags: []
@@ -69,7 +70,7 @@ Características personales:
 
 <!-- 📖 (Público) -->
 
-General Videla IV es el presidente de Córdoba y comandante supremo del Ejército Argentino. Es el heredero de una dinastía que ha gobernado la ciudad con mano de hierro desde su fundación hace casi 150 años. Bajo su mandato, Córdoba ha prosperado como potencia industrial de la Confederación, aunque esta prosperidad descansa sobre fundamentos moralmente cuestionables.
+General Videla IV es el presidente de Córdoba y comandante supremo del Ejército Argentino. Es el heredero de una dinastía que ha gobernado la ciudad con mano de hierro desde su fundación hace casi 150 años. Bajo su mandato, Córdoba ha prosperado como potencia industrial de la Confederación, aunque esta prosperidad descansa sobre fundamentos moralmente cuestionables. En 2169, un año después de la batalla de Bahía Blanca, definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. La guerra sigue, y él no abandonó la reivindicación de todo el suelo argentino, hasta las Malvinas (ver [[1_trasfondo/hitos/2168-la-zanja-de-alsina|La Zanja de Alsina]]).
 
 <!-- /📖 -->
 
