@@ -48,7 +48,7 @@ Una cicatriz antigua corre desde su sien derecha hasta la comisura de los labios
 
 ### Rol y Posición
 
-Teniente Coronel y Gobernador Militar de Córdoba (puesto creado en 2155 específicamente para él). Ostensiblemente, responde directamente a Videla IV y administra:
+Teniente Coronel y Gobernador Militar de Córdoba (puesto creado en 2155, bajo Videla III, específicamente para él). Ostensiblemente, responde directamente a Videla IV desde 2168 y administra:
 
 - Seguridad interna y policía militar
 - Control de ciudadanía y movimiento de personas
@@ -114,7 +114,7 @@ Ambas muertes fueron marcadas con símbolos religiosos distorsionados—una cruz
 
 **Relación con Monseñor Miguel y la SIA**: Aquí es donde se vuelve complejo. Mendoza **no tiene contacto directo** con [[3_personajes/principales/monseñor-miguel|Monseñor Miguel]]. Sin embargo, ambos comparten una motivación: el miedo de que el Ejército de Córdoba esté subyugando a la Iglesia. Mendoza ve esto como "herejía cívica" que debe corregirse. Si la conspiración fuera descubierta por la SIA, Monseñor Miguel podría verla inicialmente como "contaminación militar", pero eventualmente reconocería que sus objetivos (fortalecer poder eclesiástico) y los de Mendoza (crear junta militar-religiosa) podrían converger. Esto es un riesgo latente.
 
-**El Plan Verdadero (2082-2200)**: Mendoza no busca revolución rápida. Su plan es generacional:
+**El Plan Verdadero (desde 2176)**: Mendoza no busca revolución rápida. Su plan es generacional:
 1. Fase Actual (2176-2180): Purgar "contaminantes ideológicos" (académicos, sacerdotes liberales, industriales cuestionadores)
 2. Fase 2 (2180-2195): Consolidar control en monasterios clave, adoctrinar nueva generación de sacerdotes-soldados
 3. Fase 3 (2195-2210): Crear formal junta militar-religiosa que cogobirne con Videla (o reemplace a Videla si lo considera ideológicamente insuficiente)

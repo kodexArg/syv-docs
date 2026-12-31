@@ -162,7 +162,7 @@ La proclamación incluía:
 - Persecución eterna de cualquier intento de recreación de sistemas IA
 - Establecimiento de la Santa Inquisición Argentina como ejecutora
 
-La Confederación Argentina lideraba esta convergencia, convirtiéndose en el baluarte máximo del Anatema.
+Córdoba lideraba esta convergencia. La Confederación Argentina, formada un siglo después, en 2161, heredaría el lugar de baluarte máximo del Anatema.
 
 ---
 
@@ -170,7 +170,7 @@ La Confederación Argentina lideraba esta convergencia, convirtiéndose en el ba
 
 ### En la Confederación Argentina
 
-La Ley 0: Del Anatema Mecánico y la Pureza de la Mente (Constitución de 2061) articula:
+La Ley 0: Del Anatema Mecánico y la Pureza de la Mente (Constitución de 2161) articula:
 
 > "La mente del hombre es el templo de Dios; la mente de la máquina es la guarida del Adversario."
 
@@ -275,7 +275,7 @@ El Anatema Mecánico prohíbe específicamente:
 
 ---
 
-## Aplicación Confederada del Anatema (2061-2178)
+## Aplicación del Anatema (2061-2178)
 
 ### El Rol de la Iglesia y la SIA
 
@@ -338,7 +338,7 @@ Si los manuales que guían el mantenimiento de estos reactores se perdieran, si 
 
 ### Nacimiento de la Resistencia Tecnológica
 
-Mientras la Confederación consolidaba el Anatema, emergía una red internacional clandestina: los "[[1_trasfondo/facciones/facciones-menores/arpistas|Arpistas]]" ("Preservadores de la Melodía Perdida").
+Mientras el Ejército y la Iglesia consolidaban el Anatema, emergía una red internacional clandestina: los "[[1_trasfondo/facciones/facciones-menores/arpistas|Arpistas]]" ("Preservadores de la Melodía Perdida").
 
 **Premisa**: La destrucción total del conocimiento es un error igual al de crear IA sin restricciones. La solución no es la ignorancia, sino la preservación vigilada y el estudio controlado de la tecnología prohibida.
 

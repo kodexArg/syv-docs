@@ -122,7 +122,7 @@ Esto también explica por qué medicina es carrera más selectiva—es gatekeepi
 
 **Implicación**: Humanidades está fracturada y **territorialmente distribuida**. Historia en UPA y UNC es "historia permitida." Historia en Cuyo es "historia pensada libremente."
 
-**Criptografía**: Este es **espacio de máxima tensión poder**. UPA monopoliza criptoanálisis de élite (acceso a material delicado, sofisticación máxima). UNC tiene criptoanálisis mediocre pero suficiente para nivel operacional. Cuyo tiene prohibición formal desde 1989 de impartir criptografía, lo que demuestra cómo materias pueden ser **territorializadas como privilegios**.
+**Criptografía**: Este es **espacio de máxima tensión poder**. UPA monopoliza criptoanálisis de élite (acceso a material delicado, sofisticación máxima). UNC tiene criptoanálisis mediocre pero suficiente para nivel operacional. Cuyo tiene prohibición formal desde 2089 de impartir criptografía, lo que demuestra cómo materias pueden ser **territorializadas como privilegios**.
 
 **Literatura y Arte**: El arte no es permitido en ninguna universidad formalmente. Pero vive disfrazado en Literatura (Cuyo) y en Arquitectura/Ingeniería Civil (UNC). Literatura en Cuyo es donde expresión artística crítica ocurre. Arquitectura en UNC es donde funcionalidad y belleza coexisten sin ser nominada como "arte."
 
@@ -193,7 +193,7 @@ Existe un tema que expone claramente cómo poder es distribuido desigualmente en
 
 La Universidad Pontificia de América, en su Scriptorium de Criptoanálisis subterráneo, mantiene **criptografía de élite absoluta**. Acceso a material clasificado que ninguna otra institución recibe. Capacidad para decodificar sistemas de sofisticación que UNC no puede ni aproximarse.
 
-Este monopolio no es accidental. Fue deliberado. En 1989, durante negociaciones de poder entre Iglesia (emergente) y Ejército (también emergente), se acordó: **Iglesia mantiene monopolio sobre criptografía de élite. Ejército obtiene monopolio sobre armas.**
+Este monopolio no es accidental. Fue deliberado. En 2089, durante negociaciones de poder entre Iglesia (emergente) y Ejército (también emergente), se acordó: **Iglesia mantiene monopolio sobre criptografía de élite. Ejército obtiene monopolio sobre armas.**
 
 Esto tiene implicaciones profundas: la Iglesia no puede producir armas, pero puede **saber todo lo que poder militar quiere ocultar**. El Ejército puede producir armas, pero **depende de Iglesia para descifrar comunicaciones enemigas estratégicamente importantes**.
 
@@ -217,7 +217,7 @@ Algunos de los mejores criptógrafos de Córdoba intentan transferencia a UPA (r
 
 ### Cuyo y la Prohibición Silenciosa
 
-Mendoza **tiene prohibición legal de 1989 de enseñar criptografía**. No es tema controversial—es simplemente **ley inmutable**. Cuyo nunca ha tenido departamento de criptografía.
+Mendoza **tiene prohibición legal de 2089 de enseñar criptografía**. No es tema controversial—es simplemente **ley inmutable**. Cuyo nunca ha tenido departamento de criptografía.
 
 ¿Por qué? Porque demostraría demasiado claramente que poder está distribuido territorialmente. Si Mendoza tuviera criptógrafos, sería cuestión para discutir. Al no tenerla, es **hecho aceptado**.
 

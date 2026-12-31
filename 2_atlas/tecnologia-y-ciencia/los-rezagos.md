@@ -52,7 +52,7 @@ El protocolo de la SIA es inmediato: los Censores que descubren un artefacto act
 
 La posesión de partes desarmadas o no funcionales de tecnología antigua conlleva, en el mejor de los casos, la condena a los **campos de reeducación estatal**. Allí, los infractores terminan sus días como mano de obra esclava, pagando con su esfuerzo físico la "purificación" de su transgresión técnica.
 
-Los campos de reeducación operan principalmente en las regiones desérticas del sur confederado (provincias de La Pampa y Río Negro en la geografía pre-guerra). Los internos trabajan en excavación de minerales, recuperación forzada de metales de los depósitos de residuos industriales pre-bélicos, y construcción de fortificaciones de defensa climática. La mortalidad en estos campos es aproximadamente del 40% anual, principalmente por exposición a contaminación química de los depósitos antiguos.
+Los campos de reeducación operan principalmente en las regiones desérticas del sur confederado (la provincia de La Pampa en la geografía pre-guerra). Los internos trabajan en excavación de minerales, recuperación forzada de metales de los depósitos de residuos industriales pre-bélicos, y construcción de fortificaciones de defensa climática. La mortalidad en estos campos es aproximadamente del 40% anual, principalmente por exposición a contaminación química de los depósitos antiguos.
 
 <!-- /🔐☠️ -->
 

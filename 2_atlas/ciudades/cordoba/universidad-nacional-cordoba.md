@@ -58,7 +58,7 @@ El Ejército hizo acuerdo pragmático: financiaría la reconstrucción de la Uni
 
 ### 2065-2100: Expansión y Estandarización
 
-La UNC creció explosivamente. A medida que la Confederación se consolidaba, demanda de ingenieros y técnicos crecía constantemente. Se construyeron nuevos edificios, se expandieron laboratorios, se crearon nuevas carreras.
+La UNC creció explosivamente. A medida que Córdoba consolidaba su poder, la demanda de ingenieros y técnicos crecía constantemente. Se construyeron nuevos edificios, se expandieron laboratorios, se crearon nuevas carreras.
 
 Lo crucial: el Ejército demandaba que todos los egresados de Ingeniería Mecánica completaran un **año de servicio obligatorio** en talleres militares, permitiendo al Ejército primer acceso a talento. Esta práctica continúa en 2178.
 

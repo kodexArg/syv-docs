@@ -44,7 +44,7 @@ Durante caos de fin de mundo antiguo y Grande Guerra:
 - Creación de guaraespaldas de cordillera
 
 ### **2047-2061: Consolidación del Control**
-Post-guerra y consolidación de Confederación:
+Post-guerra y consolidación del control cordobés:
 - Población aumentó a 600.000 (por reclutamiento forzoso + migración de refugiados)
 - Infraestructura militar expandida: torres de vigilancia, fortines, almacenes
 - Institución del **"Peaje Viviente"**: población existe para mantener control

@@ -62,7 +62,7 @@ La respuesta emergió lentamente: enseñaríamos lo que servía **ahora**. Medic
 
 ### 2070-2100: Consolidación y Poder
 
-A medida que la Confederación Argentina se formalizaba (2061), la Iglesia consolidaba su autoridad. La Universidad Papa Francisco se transformó en instrumento de legitimación intelectual. Se construyeron los edificios permanentes. Se desarrollaron currículos formales. Se atrajo a investigadores de toda la Confederación y, lentamente, de más allá de las fronteras.
+A medida que se asentaba el orden nacido del Anatema de 2061, la Iglesia consolidaba su autoridad. La Universidad Papa Francisco se transformó en instrumento de legitimación intelectual. Se construyeron los edificios permanentes. Se desarrollaron currículos formales. Se atrajo a investigadores de todas las ciudades y, lentamente, de más allá de las fronteras.
 
 Fue en estos años que la reputación comenzó a cimentarse. Una médica egresada de la UPA, la Hermana María Consolata, fue quien desarrolló la técnica de **sutura sin aguja de metal** (usando filamento de colágeno animal), revolucionando la cirugía sin violar el espíritu del Anatema Mecánico. Un arqueólogo, el Padre Gonzalo Rivas, clasificó los artefactos del Archivo Secreto con tal rigor que su catálogo se convirtió en referencia obligatoria para toda investigación futura.
 

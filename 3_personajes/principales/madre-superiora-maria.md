@@ -42,7 +42,7 @@ Un espectro de autoridad que habita el Faro como si fuera el único lugar del mu
 
 ### Rol y Posición
 
-María es la cabeza administrativa y espiritual de la [[1_trasfondo/facciones/iglesia-de-darsena/inquisicion|Santa Inquisición Argentina]]. Vive en soledad absoluta en la cúspide de la Torre del Faro y desde allí comanda a su rebaño — monjas, iniciadas y Hermanas de Batalla — como piezas en un tablero invisible. No responde a obispos ni cardenales en asuntos operacionales; su autoridad emana directamente del Preámbulo Constitucional. Supervisa:
+María es la cabeza administrativa y espiritual del Faro de la [[1_trasfondo/facciones/iglesia-de-darsena/inquisicion|Santa Inquisición Argentina]], bajo la autoridad de [[3_personajes/principales/monseñor-miguel|Monseñor Miguel]]. Vive en soledad absoluta en la cúspide de la Torre del Faro y desde allí comanda a su rebaño — monjas, iniciadas y Hermanas de Batalla — como piezas en un tablero invisible. No responde a obispos ni cardenales en asuntos operacionales; su autoridad emana directamente del Preámbulo Constitucional. Supervisa:
 
 - Operaciones de todas las Monjas y Hermanas de Batalla en Dársena
 - Administración del Sistema de Iniciados en El Faro (selección, entrenamiento, "derivación")
@@ -72,7 +72,7 @@ María cree sinceramente que el Faro es el baluarte final contra la herejía y l
 ### Trasfondo
 
 <!-- 📖 (Público) -->
-María pasó sus primeras décadas como hermana activa de la orden de caridad que entonces operaba en Las Tuberías y los Barrios del Muro. Era reconocida oficialmente como Campeona de la Iglesia por su capacidad de liderazgo y su participación directa en casos de posesión — incluidos exorcismos que sus colegas no se atrevían a encarar. Su ascenso fue gradual, constante y merecido. Hace treinta y cinco años, durante una época de crisis paranormal aguda en Dársena, el entonces Obispo Arzobispo la eligió para dirigir la Santa Inquisición Argentina. Su genio organizacional transformó el Faro de una institución religiosa lánguida en un motor de seguridad espiritual y militar. El sistema de Iniciados que diseñó es legendario: tasa de 87% de éxito en identificar futuros inquisidores, monjas y custodios. Bajo su dirección, las herejías paranormales en Isla Oriental cayeron a casi cero.
+María pasó sus primeras décadas como hermana activa de la orden de caridad que entonces operaba en Las Tuberías y los Barrios del Muro. Era reconocida oficialmente como Campeona de la Iglesia por su capacidad de liderazgo y su participación directa en casos de posesión — incluidos exorcismos que sus colegas no se atrevían a encarar. Su ascenso fue gradual, constante y merecido. Hace treinta y cinco años, durante una época de crisis paranormal aguda en Dársena, el entonces Obispo Arzobispo la eligió para dirigir el Faro de la Santa Inquisición Argentina. Su genio organizacional transformó el Faro de una institución religiosa lánguida en un motor de seguridad espiritual y militar. El sistema de Iniciados que diseñó es legendario: tasa de 87% de éxito en identificar futuros inquisidores, monjas y custodios. Bajo su dirección, las herejías paranormales en Isla Oriental cayeron a casi cero.
 
 Su confinamiento voluntario a 100 metros de toda tecnología es tanto deber religioso como estrategia personal: así nada puede interferir con su comunión directa con la voluntad divina. O así lo predica.
 <!-- /📖 -->
