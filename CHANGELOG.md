@@ -1,6 +1,12 @@
 # Changelog
 
 ## [Unreleased]
+- group: origen-de-la-confederacion
+  priority: high
+  changes:
+    - feat(canon): confederacion-argentina — sección «El origen»: de la alianza de 2060 a Videla III y el Pacto de Unión de 2161; enlazada desde cronologia, sinopsis y videla-iv
+    - fix(canon): Mendoza firmó el pacto, aunque en los hechos entra y sale de él
+
 - group: barrido-de-contradicciones
   priority: high
   changes:

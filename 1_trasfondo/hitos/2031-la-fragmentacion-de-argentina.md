@@ -65,7 +65,7 @@ Santa Fe intentó algo diferente. Los gobernadores de las provincias litoraleña
 
 Mendoza, protegida por los Andes, se cerró sin que nadie lo notara. Construyó su fortaleza y se ordenó alrededor de un feudo militar con características particulares. Mendoza se extendió con los años. Militarizó todos los pasos cordilleranos y expulsó o tomó por prisioneros de campos forzados a los refugiados que llegaban desde el este, desde el sur y desde Chile. Testimonios de supervivientes hablan de columnas de miles de personas caminando por rutas 7 y 40, rechazadas en Uspallata y Malargüe, muriendo de frío y hambre en las montañas. Mendoza sobrevivió, sí, pero al costo de su humanidad.
 
-Hoy, Mendoza es poco más que un buen vecino. Su frontera es Chile, y ocupa celosamente su tierra. A la Confederación no le combiene de ninguna manera importunarla, así es que la paz está asegurada, y el mercado y la religión fluyen sin problema entre la Región Cuyana y el resto del continente. La base más próxima es San Martín y la frontera es incómoda pero fluye.
+Hoy, aunque firmó el pacto, Mendoza es en los hechos poco más que un buen vecino. Su frontera es Chile, y ocupa celosamente su tierra. Al resto de la Confederación no le conviene de ninguna manera importunarla, así es que la paz está asegurada, y el mercado y la religión fluyen sin problema entre la Región Cuyana y el resto del continente. La base más próxima es San Martín y la frontera es incómoda pero fluye.
 
 ## La Guerra Civil Argentina (2031-2035... y más allá)
 

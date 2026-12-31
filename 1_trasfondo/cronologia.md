@@ -274,7 +274,7 @@ Comenzaban los años anárquicos, y faltaría mucho más para que la [[1_trasfon
 
 ## 2161-2178: La Confederación Argentina
 
-Y así llegamos a la formación de la Confederación. La idea fue de Videla III, el Religioso, que había atado a la Iglesia con el poder militar. En 2161, tres ciudades-estado —Córdoba, Fuerte San Martín y Ciudad Dársena—, agotadas de odiarse, decidieron unirse bajo el miedo común a la tecnología y la presión de migrantes que llegaban desde las fronteras. No fue un matrimonio por amor, sino por espanto. Al poco tiempo, Mendoza, que se había apartado, se sumó al pacto. Entre las cuatro, re-fundaron y recuperaron San Luis, ciudad que había quedado despoblada durante la Edad Oscura, convirtiéndola en la quinta columna de la Confederación.
+Y así llegamos a la formación de la Confederación. La idea fue de Videla III, el Religioso, que había atado a la Iglesia con el poder militar. En 2161, tres ciudades-estado —Córdoba, Fuerte San Martín y Ciudad Dársena—, agotadas de odiarse, decidieron unirse bajo el miedo común a la tecnología y la presión de migrantes que llegaban desde las fronteras. No fue un matrimonio por amor, sino por espanto. Al poco tiempo, Mendoza, que se había apartado, se sumó al pacto. Entre las cuatro, re-fundaron y recuperaron San Luis, ciudad que había quedado despoblada durante la Edad Oscura, convirtiéndola en la quinta columna de la Confederación. A ese acuerdo se lo llama Pacto de Unión (ver [[1_trasfondo/facciones/confederacion-argentina#El origen|el origen de la Confederación]]).
 
 ### 2168-2169: La Zanja de Alsina (hito)
 

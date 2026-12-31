@@ -138,7 +138,7 @@ Y en el vacío de autoridad, la Iglesia Católica —institución milenaria, org
 
 ### La Confederación (2161-2177)
 
-2161: Tres ciudades —Córdoba, Dársena, Fuerte San Martín— firmaron el Pacto de Unión.
+2161: Tres ciudades —Córdoba, Dársena, Fuerte San Martín— firmaron el [[1_trasfondo/facciones/confederacion-argentina#El origen|Pacto de Unión]]. La idea era de Videla III, el Religioso.
 
 Mendoza se sumó pronto.
 
