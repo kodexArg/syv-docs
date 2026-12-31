@@ -39,6 +39,15 @@ Hombre robusto de mediana edad, con los rasgos típicos de la elite militar cord
 
 Heredero de la **Dinastía Videla**, que gobierna Córdoba desde su reorganización en 2031. Como cuarta generación, es el depositario de 147 años de autoridad militar ininterrumpida. Su título oficial sigue siendo "Presidente" — se lo nombra *General Videla IV*, *Generalísimo*, *Comandante en Jefe*, pero nunca "Emperador", y nadie lo corona. La ironía es exacta: **la figura es la del Emperador; el papel que firma es el de un funcionario electo**. Nadie en la Confederación lo diría en voz alta, pero todos actúan en consecuencia.
 
+### La dinastía
+
+- **Videla I**: gobernador de Córdoba, ya muy veterano cuando en 2031 proclama la República Autónoma.
+- **Videla II**: hereda la gobernación de la inmensa Córdoba, pone la fuerza detrás del [[1_trasfondo/codex/anatema-mecanico|Anatema]] en 2061 y muere temprano.
+- **Videla III, el Religioso**: tiene el reinado más largo y reivindica a su padre. Forja los lazos con la Iglesia y el poder militar de los que sale la idea de la Confederación. Sus últimos años son sangrientos.
+- **Videla IV**: toma el poder en 2168.
+
+### El alcance de su autoridad
+
 Su autoridad, en tanto Emperador de facto, es la **completa expresión del poder ejecutivo** de la Confederación:
 
 - Comandante en Jefe de las tres Fuerzas — Ejército, Armada, Fuerza Aérea — sin excepción de rama
@@ -70,15 +79,15 @@ Características personales:
 
 <!-- 📖 (Público) -->
 
-General Videla IV es el presidente de Córdoba y comandante supremo del Ejército Argentino. Es el heredero de una dinastía que ha gobernado la ciudad con mano de hierro desde su fundación hace casi 150 años. Bajo su mandato, Córdoba ha prosperado como potencia industrial de la Confederación, aunque esta prosperidad descansa sobre fundamentos moralmente cuestionables. En 2169, un año después de la batalla de Bahía Blanca, definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. La guerra sigue, y él no abandonó la reivindicación de todo el suelo argentino, hasta las Malvinas (ver [[1_trasfondo/hitos/2168-la-zanja-de-alsina|La Zanja de Alsina]]).
+General Videla IV es el presidente de Córdoba y comandante supremo del Ejército Argentino. Es el heredero de una dinastía que ha gobernado la ciudad con mano de hierro desde su fundación hace casi 150 años. Bajo su mandato, Córdoba ha prosperado como potencia industrial de la Confederación, aunque esta prosperidad descansa sobre fundamentos moralmente cuestionables. Tomó el poder en 2168, el año de la batalla de Bahía Blanca, y en 2169 definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. La paz nunca se firmó, y él no abandonó la reivindicación de todo el suelo argentino, hasta las Malvinas (ver [[1_trasfondo/hitos/2168-la-zanja-de-alsina|La Zanja de Alsina]]).
 
 <!-- /📖 -->
 
 <!-- 🔐 (DM) -->
 
-**Años en el Poder**: Asumió la presidencia en 2147 (hace 31 años), cuando su padre, Videla III, falleció. Su ascenso fue ceremonial—la sucesión dinástica nunca fue cuestionada.
+**Años en el Poder**: Tomó la presidencia en 2168 (hace 10 años), a los 52, el mismo año de la batalla de Bahía Blanca, después de los años finales y sangrientos de su padre, Videla III. Su ascenso fue ceremonial—la sucesión dinástica nunca fue cuestionada.
 
-**Formación**: Educado en la **Academia Militar Cordobesa** desde los 8 años. Entrenamiento brutal, estudios de estrategia, historia militar, economía política. A los 20 años era coronel. A los 35, general de cuerpo de ejército. A los 45, segundo al mando del Ejército (bajo su padre). La sucesión fue inevitable.
+**Formación**: Educado en la **Academia Militar Cordobesa** desde los 8 años. Entrenamiento brutal, estudios de estrategia, historia militar, economía política. A los 20 años era coronel. A los 35, general de cuerpo de ejército. A los 45, segundo al mando del Ejército (bajo su padre), cuando se firmó el Pacto de Unión. Desde ese lugar contuvo, junto a la Iglesia, lo peor de esos años. La sucesión fue inevitable.
 
 **El Cálculo Político**: Videla IV heredó una ciudad ya poderosa pero con problemas crecientes:
 - Presión demográfica (migraciones)
@@ -111,7 +120,7 @@ Este es el quid del conflicto narrativo: Videla IV se cree en control absoluto, 
 - **Teniente Coronel Gobernador de Córdoba**: Su general más cercano y líder de la conspiración (desconocida para Videla)
 - **Monseñor Miguel, Gran Inquisidor**: Rival ideológico. Ambos compiten por hegemonía confederal
 - **Damián DiConte**: Detective que descubre la conspiración, ahora fugitivo
-- **Videla III** (padre, fallecido 2147): Predecessor que le enseñó el modelo de represión pragmática
+- **Videla III, el Religioso** (padre, gobernó hasta 2168): le enseñó el mando y la represión. De sus años sangrientos aprendió, por contraste, a contenerse
 - **Elite Militar de Córdoba**: Oficiales superiores, muchos de los cuales son leales al Ejército antes que a Videla personalmente
 
 ## Recursos y Poder

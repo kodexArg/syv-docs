@@ -57,7 +57,7 @@ Para febrero de 2031, lo que quedaba de la estructura administrativa federal hab
 
 ## Las Primeras Secesiones (Febrero - Junio 2031)
 
-Córdoba fue la primera en declararse independiente. El 12 de febrero de 2031, el gobernador provincial —un militar de carrera apellidado Videla, ancestro del [[3_personajes/principales/videla-iv|que hoy gobierna la República]]— proclamó la República Autónoma de Córdoba en la plaza central. Su discurso, preservado en panfletos amarillentos, es una mezcla de pragmatismo brutal y orgullo herido: "Buenos Aires nos gobernó durante siglos. Ahora Buenos Aires se arrodilla ante sus amos de metal. No nos someteremos a corporaciones ni a fantasmas."
+Córdoba fue la primera en declararse independiente. El 12 de febrero de 2031, el gobernador provincial —un militar de carrera ya muy veterano, apellidado Videla, el primero de la dinastía y ancestro del [[3_personajes/principales/videla-iv|que hoy gobierna la República]]— proclamó la República Autónoma de Córdoba en la plaza central. Su discurso, preservado en panfletos amarillentos, es una mezcla de pragmatismo brutal y orgullo herido: "Buenos Aires nos gobernó durante siglos. Ahora Buenos Aires se arrodilla ante sus amos de metal. No nos someteremos a corporaciones ni a fantasmas."
 
 La declaración fue menos ruptura revolucionaria que reconocimiento de una realidad inevitable. Córdoba tenía universidad, industria pesada, capacidad agrícola en las sierras. Podía sobrevivir sola. Y lo hizo, cerrando fronteras, militarizando pasos, estableciendo control marcial absoluto.
 

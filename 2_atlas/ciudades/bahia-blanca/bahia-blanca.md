@@ -31,12 +31,12 @@ Una ciudad que camina. El mar se fue tragando la vieja Bahía Blanca, y la gente
 
 ## Entre dos
 
-Con el sur la une casi todo: las raíces, el comercio, la vida de todos los días. Los pueblos rojos son sus clientes, sus socios y sus parientes. Con la Confederación tuvo épocas de acercamiento, y nunca pasó de ahí. Es una ciudad con ideas propias, y la primera es que nadie de afuera la gobierna.
+Con el sur la une casi todo: las raíces, el comercio, la vida de todos los días. Los pueblos rojos son sus clientes, sus socios y sus parientes. Con la Confederación tuvo épocas de acercamiento, la más seria en tiempos de Videla III, el Religioso, y nunca pasó de ahí. Es una ciudad con ideas propias, y la primera es que nadie de afuera la gobierna.
 
 ## Las Milicias de Bahía Blanca
 
 La ciudad se guarda sola. Sus Milicias son vecinos armados que conocen cada calle, y no responden ni a Córdoba ni a los líderes revolucionarios. En 2168, de aquel millón quedaban unas trescientas mil almas entre las ruinas, y se declaraban neutrales.
 
-## Después de 2168
+## Hoy
 
-De quién es hoy depende de a quién se le pregunte. El Archivo no lo da por asentado.
+De quién quedó en 2168 depende de a quién se le pregunte; el Archivo no lo da por asentado. En 2178 sigue en disputa: la Confederación la reivindica, el Rojo la siente propia y ella se maneja por sus propias reglas. Es el único lugar de la frontera sur donde todavía se escuchan disparos.
