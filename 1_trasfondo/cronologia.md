@@ -278,7 +278,7 @@ Y así llegamos a la formación de la Confederación. La idea fue de Videla III,
 
 ### 2168-2169: La Zanja de Alsina (hito)
 
-En el sur, la Confederación tuvo su guerra grande. En 2168 peleó con el [[1_trasfondo/facciones/ejercito-rojo|Ejército Rojo]] por [[2_atlas/ciudades/bahia-blanca/bahia-blanca|Bahía Blanca]], una ciudad autárquica que no era de ninguno de los dos y que había sido la cuna del Rojo. De quién quedó la ciudad, los legajos no se ponen de acuerdo. Ese mismo año Videla IV tomó el poder, después de los años sangrientos de su padre. En 2169, con Bahía Blanca o sin ella, definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. No fue el final de la guerra ni de la reivindicación, que llega hasta las Malvinas. Con los años la línea se calló, salvo en la propia Bahía Blanca, que sigue en disputa.
+En el sur, la Confederación tuvo su guerra grande. En 2168 peleó con el [[1_trasfondo/facciones/ejercito-rojo|Ejército Rojo]] por [[2_atlas/ciudades/bahia-blanca/bahia-blanca|Bahía Blanca]], una ciudad autárquica que no era de ninguno de los dos y que había sido la cuna del Rojo. De quién quedó la ciudad, los legajos no se ponen de acuerdo. Ese mismo año, después de unos últimos años sangrientos, Videla III le entregó el poder a su hijo, Videla IV. En 2169, con Bahía Blanca o sin ella, Videla IV definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. No fue el final de la guerra ni de la reivindicación, que llega hasta las Malvinas. Con los años la línea se calló, salvo en la propia Bahía Blanca, que sigue en disputa.
 
 *Ver hito completo: [[1_trasfondo/hitos/2168-la-zanja-de-alsina|2168-la-zanja-de-alsina]]*
 

@@ -64,7 +64,7 @@ He pedido el parte de guerra tres veces. Las tres me contestaron que está en co
 
 ## 2169: la raya
 
-En lo que sigue no hay dos versiones. El mismo año de la batalla, el General [[3_personajes/principales/videla-iv|Videla IV]] sucedió a su padre en el poder. Lo primero que hizo fue darle orden a esa guerra. En 2169, con Bahía Blanca o sin ella, definió con los líderes revolucionarios del sur una frontera clara: la Zanja de Alsina es, desde ese año, el límite de la Confederación Argentina.
+En lo que sigue no hay dos versiones. El mismo año de la batalla, Videla III le entregó el poder a su hijo, el General [[3_personajes/principales/videla-iv|Videla IV]]. Del viejo no hay acta de defunción: se lo supone vivo. Lo primero que hizo el hijo fue darle orden a esa guerra. En 2169, con Bahía Blanca o sin ella, definió con los líderes revolucionarios del sur una frontera clara: la Zanja de Alsina es, desde ese año, el límite de la Confederación Argentina.
 
 Fue una frontera, no una renuncia. La [[1_trasfondo/codex/constitucion-argentina|Ley II]] sigue mandando recuperar cada palmo de suelo argentino, hasta las Malvinas, y ningún papel de 2169 dice lo contrario. Tampoco dice «paz»: nadie la firmó. La guerra continuó. Lo que cambió es que los dos lados supieron dónde estaba la línea, y que Bahía Blanca siguió reclamada.
 

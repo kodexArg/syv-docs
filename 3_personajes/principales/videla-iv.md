@@ -43,8 +43,8 @@ Heredero de la **Dinastía Videla**, que gobierna Córdoba desde 2057, mucho des
 
 - **Videla I**: de él casi no se sabe nada, salvo que gobernó Córdoba entre 2057 y 2061, ya muy veterano.
 - **Videla II**: toma la gobernación de la inmensa Córdoba en 2061, pone la fuerza detrás del [[1_trasfondo/codex/anatema-mecanico|Anatema]] y muere temprano, hacia 2090.
-- **Videla III, el Religioso** (nacido ~2072): tiene el reinado más largo, desde ~2090, cuando tenía 18 años, hasta 2168, a los 96. Reivindica a su padre. Es amigo de [[3_personajes/principales/monseñor-miguel|Monseñor Miguel]] y del cardenal [[3_personajes/principales/sumo-pontifice|Estanislao Máquez]], que todavía no era Papa. Forja los lazos con la Iglesia y el poder militar de los que sale la idea de la Confederación. Sus últimos años son sangrientos.
-- **Videla IV**: toma el poder en 2168.
+- **Videla III, el Religioso** (nacido ~2072): tiene el reinado más largo, desde ~2090, cuando tenía 18 años, hasta 2168, a los 96. Reivindica a su padre. Es amigo de [[3_personajes/principales/monseñor-miguel|Monseñor Miguel]] y del cardenal [[3_personajes/principales/sumo-pontifice|Estanislao Máquez]], que todavía no era Papa. Forja los lazos con la Iglesia y el poder militar de los que sale la idea de la Confederación. Sus últimos años son sangrientos. En 2168 le entrega el poder a su hijo; en 2178 se lo supone vivo, con 106 años.
+- **Videla IV**: recibe el poder de su padre en 2168.
 
 ### El alcance de su autoridad
 
@@ -85,7 +85,7 @@ General Videla IV es el presidente de Córdoba y comandante supremo del Ejércit
 
 <!-- 🔐 (DM) -->
 
-**Años en el Poder**: Tomó la presidencia en 2168 (hace 10 años), a los 52, el mismo año de la batalla de Bahía Blanca, después de los años finales y sangrientos de su padre, Videla III. Su ascenso fue ceremonial—la sucesión dinástica nunca fue cuestionada.
+**Años en el Poder**: Tomó la presidencia en 2168 (hace 10 años), a los 52, el mismo año de la batalla de Bahía Blanca. Se la entregó su padre, Videla III, después de sus años finales y sangrientos. Su ascenso fue ceremonial—la sucesión dinástica nunca fue cuestionada.
 
 **Formación**: Educado en la **Academia Militar Cordobesa** desde los 8 años. Entrenamiento brutal, estudios de estrategia, historia militar, economía política. A los 20 años era coronel. A los 35, general de cuerpo de ejército. A los 45, segundo al mando del Ejército (bajo su padre), cuando se firmó el Pacto de Unión. Desde ese lugar contuvo, junto a la Iglesia, lo peor de esos años. La sucesión fue inevitable.
 
@@ -120,7 +120,7 @@ Este es el quid del conflicto narrativo: Videla IV se cree en control absoluto, 
 - **Teniente Coronel Gobernador de Córdoba**: Su general más cercano y líder de la conspiración (desconocida para Videla)
 - **Monseñor Miguel, Gran Inquisidor**: Rival ideológico. Ambos compiten por hegemonía confederal
 - **Damián DiConte**: Detective que descubre la conspiración, ahora fugitivo
-- **Videla III, el Religioso** (padre, gobernó hasta 2168): le enseñó el mando y la represión. De sus años sangrientos aprendió, por contraste, a contenerse
+- **Videla III, el Religioso** (padre, entregó el poder en 2168 y se lo supone vivo): le enseñó el mando y la represión. De sus años sangrientos aprendió, por contraste, a contenerse
 - **Elite Militar de Córdoba**: Oficiales superiores, muchos de los cuales son leales al Ejército antes que a Videla personalmente
 
 ## Recursos y Poder
