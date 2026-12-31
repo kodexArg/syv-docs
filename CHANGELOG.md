@@ -1,6 +1,13 @@
 # Changelog
 
 ## [Unreleased]
+- group: miguel-y-estanislao-fechas
+  priority: high
+  changes:
+    - fix(canon): Estanislao III es Papa desde 2170, a los 68 (antes, 2156)
+    - fix(canon): Videla III entrega el poder en 2168 y en 2178 se lo supone vivo
+    - fix(canon): Monseñor Miguel maneja la Inquisición desde muchísimo antes de 2150; ni la fecha ni su edad real constan
+
 - group: videla-iii-amigos
   priority: high
   changes:

@@ -81,19 +81,19 @@ Frase característica: "La Iglesia debe gobernar con firmeza, pero firmeza no si
 
 <!-- 📖 (Público) -->
 
-Su Santidad, Sumo Pontífice Estanislao III, es el cabeza espiritual de la Iglesia Confederal. Ha servido como Papa durante 22 años (desde 2156), continuando una tradición de papas que se remontan a la refundación de la Santa Sede en Dársena. Es conocido por su erudición, su diplomacia y su dedicación a la preservación del conocimiento teológico en los archivos de la Basílica.
+Su Santidad, Sumo Pontífice Estanislao III, es el cabeza espiritual de la Iglesia Confederal. Ha servido como Papa durante 8 años (desde 2170), continuando una tradición de papas que se remontan a la refundación de la Santa Sede en Dársena. Es conocido por su erudición, su diplomacia y su dedicación a la preservación del conocimiento teológico en los archivos de la Basílica.
 
 <!-- /📖 -->
 
 <!-- 🔐 (DM) -->
 
-**Nombre Real e Historia**: Su verdadero nombre es Estanislao Máquez de los Ángeles, nacido en Mendoza. Es hijo de una familia aristocrática local con conexiones al poder militar. Fue sacerdote desde los 20 años, obispo a los 40, cardenal a los 60, Papa a los 54 (en 2156).
+**Nombre Real e Historia**: Su verdadero nombre es Estanislao Máquez de los Ángeles, nacido en Mendoza. Es hijo de una familia aristocrática local con conexiones al poder militar. Fue sacerdote desde los 20 años, obispo a los 40, cardenal a los 60, Papa a los 68 (en 2170).
 
-Su elección fue política—la Curia necesitaba un Papa que pudiera ejercer legitimidad mientras Monseñor Miguel consolidaba poder sobre la SIA. Estanislao fue elegido porque era lo suficientemente inteligente para comprender la teología, lo suficientemente dócil para no desafiar a Monseñor Miguel, y lo suficientemente distinguido para darle respetabilidad al Papado.
+Su elección fue política—la Curia necesitaba un Papa que pudiera ejercer legitimidad con Monseñor Miguel ya dueño de la SIA desde hacía muchísimo. Estanislao fue elegido porque era lo suficientemente inteligente para comprender la teología, lo suficientemente dócil para no desafiar a Monseñor Miguel, y lo suficientemente distinguido para darle respetabilidad al Papado.
 
-**Los Primeros Años (2156-2170)**: Estanislao intentó ser un Papa activo. Escribió encíclicas sobre el Anatema Mecánico, reformó los seminarios, fortaleció la red educativa. Para 2165, era claro que Monseñor Miguel NO estaba interesado en estar bajo autoridad papal. Cada decreto papal que se opusiera (sutilmente) a los métodos de la SIA era ignorado o desafiado. El punto de quiebre fue cuando Estanislao intentó investigar desapariciones bajo custodia de la Inquisición. Monseñor Miguel le envió un mensaje simple: "El Papa fue sabio al no insistir."
+**Los Primeros Años (2170-2174)**: Estanislao intentó ser un Papa activo. Escribió encíclicas sobre el Anatema Mecánico, reformó los seminarios, fortaleció la red educativa. Para 2173, era claro que Monseñor Miguel NO estaba interesado en estar bajo autoridad papal. Cada decreto papal que se opusiera (sutilmente) a los métodos de la SIA era ignorado o desafiado. El punto de quiebre fue cuando Estanislao intentó investigar desapariciones bajo custodia de la Inquisición. Monseñor Miguel le envió un mensaje simple: "El Papa fue sabio al no insistir."
 
-**Los Años de Aceptación (2170-2178)**: Estanislao aprendió su lugar. Pasó de ser Papa activo a ser Papa figurante. Su rol ahora es:
+**Los Años de Aceptación (2174-2178)**: Estanislao aprendió su lugar. Pasó de ser Papa activo a ser Papa figurante. Su rol ahora es:
 - Bendecir las decisiones que Monseñor Miguel ya ha tomado
 - Proporcionar justificación teológica para represiones
 - Ser la "cara amable" de la Iglesia (Monseñor Miguel es la cara oscura)
@@ -143,7 +143,7 @@ En el archivo secreto, bajo triple sello, Estanislao mantiene un documento que e
 ## Conexiones Importantes
 
 - **Monseñor Miguel**: Su rival nominal, superior en poder de facto
-- **[[3_personajes/principales/videla-iv|Videla III, el Religioso]]**: Fue su amigo cuando Estanislao era cardenal y todavía no era Papa
+- **[[3_personajes/principales/videla-iv|Videla III, el Religioso]]**: Su amigo desde que Estanislao era cardenal. Entregó el poder en 2168, dos años antes de que Estanislao fuera Papa
 - **Curia Romana**: Consejo de cardenales que lo asesora (pero tiene autoridad nominal)
 - **Dársena (Gobierno)**: Comparte control civil con la Armada Argentina
 - **[[3_personajes/principales/damian-diconte|Damián DiConte]]**: El detective cuyas evidencias podrían significar conflicto entre Papado y Ejército
