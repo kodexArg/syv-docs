@@ -42,7 +42,7 @@ Las entrañas del Pantano están catalogadas como **«Zona de Exploración Prohi
 
 ## Geografía: el umbral del sur
 
-El Pantano es el **borde inmediato** al sur de Dársena: pasivo, brumoso, custodiado por el desgano. Más allá de las marismas, donde el fango cede al firme, empieza otra cosa — la zona muerta de la [[2_atlas/ciudades/darsena/franja-de-alsina|Franja de Alsina]], donde la presencia militar de Dársena sí se impone y, un tramo más al sur, esperan los disparos. *El silencio es de los pantanos; los tiros, de la franja.*
+El Pantano es el **borde inmediato** al sur de Dársena: pasivo, brumoso, custodiado por el desgano. Más allá de las marismas, donde el fango cede al firme, empieza otra cosa — la zona muerta de la [[2_atlas/ciudades/darsena/franja-de-alsina|Franja de Alsina]], donde la presencia militar de Dársena sí se impone y, un tramo más al sur, empieza el país de los Rojos. *El silencio de los pantanos es de abandono; el de la franja, de tregua sin firma.*
 
 ## Superficie y población (mapa)
 

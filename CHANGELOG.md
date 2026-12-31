@@ -1,6 +1,13 @@
 # Changelog
 
 ## [Unreleased]
+- group: videla-iii-el-religioso
+  priority: high
+  changes:
+    - feat(canon): la dinastía Videla, de I a IV — Videla III, el Religioso, forja la Confederación; Videla IV toma el poder en 2168 (antes, 2147)
+    - fix(canon): cuatro generaciones, no cinco (cordoba, capital)
+    - fix(canon): en 2178 la frontera de 2169 está en silencio hace años, salvo Bahía Blanca, en disputa y con sus propias reglas; el mar es dominio pirata; el Anatema es unánime de los dos lados
+
 - group: zanja-de-alsina-2168
   priority: high
   changes:

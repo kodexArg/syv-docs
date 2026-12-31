@@ -207,9 +207,9 @@ Tasa de Preservación Estimada: 5-10% (solo élites alfabetizadas, principalment
 
 ## VI. El Renacimiento Confederal (2160-2178): La Luz Regresa
 
-### La Reorganización Bajo Videla IV
+### La Reorganización Bajo los Videla
 
-Los últimos dieciocho años han visto un resurgir del orden y la documentación sistemática. El General [[3_personajes/principales/videla-iv|Videla IV]], con todos sus defectos, ha traído estabilidad. La "Academia de Ciencias de Dársena", refundada en 2165, ha retomado la investigación formal.
+Los últimos dieciocho años han visto un resurgir del orden y la documentación sistemática. La empezó Videla III, el Religioso, con el Pacto de Unión; el General [[3_personajes/principales/videla-iv|Videla IV]], que gobierna desde 2168, con todos sus defectos ha traído estabilidad. La "Academia de Ciencias de Dársena", refundada en 2165, ha retomado la investigación formal.
 
 Documentación actual (2160-2178):
 - "Papel industrial": Las prensas volvieron a funcionar. Se imprimen leyes, decretos, periódicos (uno solo: *La Gaceta Confederal*).

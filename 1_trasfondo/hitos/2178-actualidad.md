@@ -172,13 +172,13 @@ De todo lo escrito arriba dudo, porque el Gran Silencio de 2061 nos dejó sordos
 ### El Sur: el Ejército Rojo
 
 - Bajo la mitad meridional del viejo territorio se extiende el [[1_trasfondo/facciones/ejercito-rojo|Ejército Rojo]]: un crisol de pueblos —tribus, feudos con su peonada, comunidades anarquistas auto-organizadas— que se define como «un comunismo con características regionales».
-- No controla realmente nada: lo desgarran luchas internas muy serias. Hacia la cordillera resisten feudos y comunas. Su cuna fue [[2_atlas/ciudades/bahia-blanca/bahia-blanca|Bahía Blanca]], por la que peleó con nosotros en 2168 y de cuyo dueño actual el Archivo no da fe.
-- Su capacidad real es naval, heredada de la flota de Puerto Belgrano; su principal obstáculo en el sur es justamente la Confederación, y sus rutas de navegación son una lucha constante por esquivar a nuestra Armada.
+- No controla realmente nada: lo desgarran luchas internas muy serias. Hacia la cordillera resisten feudos y comunas. Su cuna fue [[2_atlas/ciudades/bahia-blanca/bahia-blanca|Bahía Blanca]], por la que peleó con nosotros en 2168 y que sigue en disputa.
+- Su capacidad real es naval, heredada de la flota de Puerto Belgrano; su principal obstáculo en el sur es justamente la Confederación, y sus rutas de navegación son una lucha constante por esquivar a nuestra Armada. Lo demás es mar de piratas.
 - La [[1_trasfondo/hitos/2080-la-decada-de-los-bumers|Década de los Bumers]] repobló **La Patagonia**, donde hoy —según los navegantes— viven más de cien millones de personas.
 
 ### La Zona Muerta
 
-- Entre el Rojo y nosotros no hay paz firmada y la guerra sigue, pero hay frontera: la Zanja de Alsina, desde 2169 (ver [[1_trasfondo/hitos/2168-la-zanja-de-alsina|La Zanja de Alsina]]). A sus dos lados corre la [[2_atlas/ciudades/darsena/franja-de-alsina|Franja de Alsina]]: conflictos frecuentes, tráfico que fluye, y una regla simple —de este lado la presencia militar de Dársena se impone; del otro, los disparos.
+- Entre el Rojo y nosotros no hay paz firmada, pero hay frontera: la Zanja de Alsina, desde 2169 (ver [[1_trasfondo/hitos/2168-la-zanja-de-alsina|La Zanja de Alsina]]). A sus dos lados corre la [[2_atlas/ciudades/darsena/franja-de-alsina|Franja de Alsina]]: hace varios años que ahí no se escuchan disparos, y lo que fluye es el tráfico. La excepción es [[2_atlas/ciudades/bahia-blanca/bahia-blanca|Bahía Blanca]], en disputa y con sus propias reglas.
 
 ### El Norte: los Salvajes y los Caudillos
 
