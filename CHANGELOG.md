@@ -1,6 +1,12 @@
 # Changelog
 
 ## [Unreleased]
+- group: videla-i-casi-desconocido
+  priority: high
+  changes:
+    - fix(canon): Videla I casi no se conoce; gobernó Córdoba muchísimo después de 2031, y la República Autónoma la proclama un gobernador sin nombre
+    - fix(canon): el Anatema de 2061 no lo respalda un Videla; la dinastía todavía no gobernaba Córdoba
+
 - group: videla-iii-el-religioso
   priority: high
   changes:

@@ -23,7 +23,7 @@ ubicaciones:
 
 Córdoba es gigante continental. Su influencia industrial rivaliza con el poder naval de Ciudad Dársena: donde Dársena reza bajo campanas de la Curia, Córdoba fabrica bajo sirenas de fábrica. Ambas potencias se equilibran como dos órganos de un mismo cuerpo enfermo — una respira fe, la otra suda acero.
 
-Fundada sobre tres dogmas tras el colapso de 2030: orden, producción, autosuficiencia. La [[2_atlas/ciudades/cordoba/capital|República Autónoma de Córdoba]] fue la primera en declararse tal, con bayonetas en las rutas antes que ceremonias. Desde entonces, cuatro generaciones de la dinastía Videla gobiernan con autoritarismo centrado en producción industrial como mandamiento, seguridad interna como obsesión y expansión de influencia como destino manifiesto.
+Fundada sobre tres dogmas tras el colapso de 2030: orden, producción, autosuficiencia. La [[2_atlas/ciudades/cordoba/capital|República Autónoma de Córdoba]] fue la primera en declararse tal, con bayonetas en las rutas antes que ceremonias. La dinastía Videla llegó mucho después, y desde entonces cuatro generaciones gobiernan con autoritarismo centrado en producción industrial como mandamiento, seguridad interna como obsesión y expansión de influencia como destino manifiesto.
 
 Treinta millones de almas estratificadas en cinco castas, sostenidas sobre trabajo forzado invisible desde la comodidad de la clase trabajadora urbana. Sede de todo el alto mando del Ejército y la Fuerza Aérea de la Confederación.
 

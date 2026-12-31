@@ -14,7 +14,6 @@ related:
   - "[[1_trasfondo/facciones/iglesia-de-darsena/inquisicion|inquisicion]]"
   - "[[1_trasfondo/facciones/facciones-menores/arpistas|arpistas]]"
   - "[[3_personajes/principales/monseñor-miguel|monseñor-miguel]]"
-  - "[[3_personajes/principales/videla-iv|videla-iv]]"
   - "[[1_trasfondo/facciones/fuerzas-armadas/fuerzas-armadas|fuerzas-armadas]]"
 spoilers:
   - "El Oráculo de la Bestia: el corpus QIA capturado, no destruido, y consultado en secreto por la SIA bajo la Nueva Basílica."
@@ -240,7 +239,7 @@ La proclamación incluía:
 
 La Iglesia Católica, reconfigurada por el dolor y reunificada bajo el liderazgo del [[3_personajes/principales/monseñor-miguel|Arzobispo Miguel de Córdoba]] (que se convertiría en el primer Papa post-Anatema), brindó legitimidad espiritual.
 
-El [[1_trasfondo/facciones/fuerzas-armadas/fuerzas-armadas|Ejército Argentino]], comandado por el General [[3_personajes/principales/videla-iv|Videla II]], aportó la fuerza para implementarla.
+El [[1_trasfondo/facciones/fuerzas-armadas/fuerzas-armadas|Ejército Argentino]] aportó la fuerza para implementarla.
 
 En los días siguientes, 89 naciones firmaron tratados de adhesión al Anatema. No fue consenso político. Fue instinto de supervivencia.
 

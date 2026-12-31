@@ -37,12 +37,12 @@ Hombre robusto de mediana edad, con los rasgos típicos de la elite militar cord
 
 ### Rol y Posición
 
-Heredero de la **Dinastía Videla**, que gobierna Córdoba desde su reorganización en 2031. Como cuarta generación, es el depositario de 147 años de autoridad militar ininterrumpida. Su título oficial sigue siendo "Presidente" — se lo nombra *General Videla IV*, *Generalísimo*, *Comandante en Jefe*, pero nunca "Emperador", y nadie lo corona. La ironía es exacta: **la figura es la del Emperador; el papel que firma es el de un funcionario electo**. Nadie en la Confederación lo diría en voz alta, pero todos actúan en consecuencia.
+Heredero de la **Dinastía Videla**, que gobierna Córdoba desde mucho después de su reorganización de 2031. Es la cuarta generación. Su título oficial sigue siendo "Presidente" — se lo nombra *General Videla IV*, *Generalísimo*, *Comandante en Jefe*, pero nunca "Emperador", y nadie lo corona. La ironía es exacta: **la figura es la del Emperador; el papel que firma es el de un funcionario electo**. Nadie en la Confederación lo diría en voz alta, pero todos actúan en consecuencia.
 
 ### La dinastía
 
-- **Videla I**: gobernador de Córdoba, ya muy veterano cuando en 2031 proclama la República Autónoma.
-- **Videla II**: hereda la gobernación de la inmensa Córdoba, pone la fuerza detrás del [[1_trasfondo/codex/anatema-mecanico|Anatema]] en 2061 y muere temprano.
+- **Videla I**: de él casi no se sabe nada, salvo que gobernó Córdoba, ya muy veterano y muchísimo después de 2031.
+- **Videla II**: toma la gobernación de la inmensa Córdoba y muere temprano.
 - **Videla III, el Religioso**: tiene el reinado más largo y reivindica a su padre. Forja los lazos con la Iglesia y el poder militar de los que sale la idea de la Confederación. Sus últimos años son sangrientos.
 - **Videla IV**: toma el poder en 2168.
 
@@ -66,7 +66,7 @@ Características personales:
 - **Calculador**: Toma decisiones basadas en información incompleta, pero pocas veces revisa sus propias conclusiones
 - **Paternalista**: Cree que su gobierno es benevolente—proporciona orden, seguridad, sustento. Que los ciudadanos sean esclavos es, en su mente, un detalle técnico
 - **Narcisista funcional**: Ve la ciudad como extensión de sí mismo. Critica a su regimen es crítica personal
-- **Vanidoso de linaje**: Orgulloso de que sus antepasados hayan construido Córdoba, pero complaciente respecto a las grietas que aparecen bajo su mandato
+- **Vanidoso de linaje**: Orgulloso de lo que sus antepasados hicieron de Córdoba, pero complaciente respecto a las grietas que aparecen bajo su mandato
 
 ### Motivaciones
 
@@ -79,7 +79,7 @@ Características personales:
 
 <!-- 📖 (Público) -->
 
-General Videla IV es el presidente de Córdoba y comandante supremo del Ejército Argentino. Es el heredero de una dinastía que ha gobernado la ciudad con mano de hierro desde su fundación hace casi 150 años. Bajo su mandato, Córdoba ha prosperado como potencia industrial de la Confederación, aunque esta prosperidad descansa sobre fundamentos moralmente cuestionables. Tomó el poder en 2168, el año de la batalla de Bahía Blanca, y en 2169 definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. La paz nunca se firmó, y él no abandonó la reivindicación de todo el suelo argentino, hasta las Malvinas (ver [[1_trasfondo/hitos/2168-la-zanja-de-alsina|La Zanja de Alsina]]).
+General Videla IV es el presidente de Córdoba y comandante supremo del Ejército Argentino. Es el heredero de una dinastía que gobierna la ciudad con mano de hierro desde hace cuatro generaciones. Bajo su mandato, Córdoba ha prosperado como potencia industrial de la Confederación, aunque esta prosperidad descansa sobre fundamentos moralmente cuestionables. Tomó el poder en 2168, el año de la batalla de Bahía Blanca, y en 2169 definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. La paz nunca se firmó, y él no abandonó la reivindicación de todo el suelo argentino, hasta las Malvinas (ver [[1_trasfondo/hitos/2168-la-zanja-de-alsina|La Zanja de Alsina]]).
 
 <!-- /📖 -->
 
