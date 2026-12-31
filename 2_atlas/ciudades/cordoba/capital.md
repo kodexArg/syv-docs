@@ -35,7 +35,7 @@ Durante décadas mantuvo "fuerte hipótesis de conflicto" con los restos de Buen
 
 Estableció diálogos estratégicos con Mendoza, la otra potencia cuyana que controlaba el agua de los Andes. Con Chile fragmentado y Brasil convertido en constelación de ciudades-estado, Córdoba consolidó su hegemonía terrestre del cono sur.
 
-Desde entonces, cuatro generaciones de la **dinastía Videla** han gobernado con autoritarismo centrado en tres pilares: producción industrial como mandamiento divino, seguridad interna como obsesión paranoica, expansión de influencia como destino manifiesto.
+La **dinastía Videla** llegó mucho después, con la ciudad ya hecha. Desde entonces, cuatro generaciones han gobernado con autoritarismo centrado en tres pilares: producción industrial como mandamiento divino, seguridad interna como obsesión paranoica, expansión de influencia como destino manifiesto.
 
 Es miembro clave de la Confederación Argentina. Pero su relación con Dársena es matrimonio forzado. Rivalidad estratégica disfrazada de alianza. Ambas compiten por hegemonía política y militar. Córdoba controla Ejército y Fuerza Aérea. Dársena controla la Armada y el dogma religioso. Se necesitan. Se odian. Funcionan.
 
@@ -61,7 +61,7 @@ Esta división no es accidente. Es cálculo deliberado de Videla. La clase traba
 
 ### Presidencia y Alto Mando
 
-El poder está centralizado en la figura del Presidente, actualmente **Videla IV**, cuarto de la dinastía fundacional. No hay elecciones. Hay sucesión. El mando se transmite de padre a hijo como sacramento genético.
+El poder está centralizado en la figura del Presidente, actualmente **Videla IV**, cuarto de la dinastía. No hay elecciones. Hay sucesión. El mando se transmite de padre a hijo como sacramento genético.
 
 Córdoba es también sede de todo el [[1_trasfondo/facciones/fuerzas-armadas/fuerzas-armadas|alto mando del Ejército y la Fuerza Aérea]] de la Confederación. Esto le otorga control casi total sobre las fuerzas terrestres y aéreas de la alianza. Los generales cordobeses mueven ejércitos confederados como piezas de ajedrez. Dársena controla la Armada, pero no puede proyectar poder más allá de la costa. Córdoba puede aplastar ciudades tierra adentro.
 
