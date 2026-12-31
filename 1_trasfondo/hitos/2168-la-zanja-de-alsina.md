@@ -41,9 +41,9 @@ La criatura creció lejos de la cuna. Hacia 2150 Bahía Blanca ya era otra cosa:
 
 ## Los años del Religioso
 
-Gobernaba entonces Videla III, a quien llamaban **el Religioso**: el del reinado largo, el que se pasó la vida reivindicando a su padre. Fue él quien ató a la Iglesia con el poder militar, y de ese nudo salió la idea misma de la Confederación. Con Mendoza recién apartada y las provincias del norte perdiéndose una por una, quiso reforzar los lazos con Bahía Blanca y traerla al pacto. La ciudad no entró.
+Gobernaba entonces Videla III, a quien llamaban **el Religioso**: el del reinado largo, el que se pasó la vida reivindicando a su padre. Fue él quien ató a la Iglesia con el poder militar, y de ese nudo salió la idea misma de la Confederación. No era solo política: fue amigo de [[3_personajes/principales/monseñor-miguel|Monseñor Miguel]] y de Su Santidad [[3_personajes/principales/sumo-pontifice|Estanislao III]]. Con Mendoza recién apartada y las provincias del norte perdiéndose una por una, quiso reforzar los lazos con Bahía Blanca y traerla al pacto. La ciudad no entró.
 
-Los bandos todavía no estaban claros, y las guerras siguieron. Sus últimos años fueron sangrientos. Hubieran sido peores sin la contención de la Iglesia y de su propio hijo.
+Los bandos todavía no estaban claros, y las guerras siguieron. Sus últimos años fueron sangrientos: llegó a los 96 todavía en el poder. Hubieran sido peores sin la contención de la Iglesia y de su propio hijo.
 
 ## 2168: la batalla
 
