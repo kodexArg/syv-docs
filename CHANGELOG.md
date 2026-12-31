@@ -6,7 +6,9 @@
   changes:
     - fix(canon): Estanislao III es Papa desde 2170, a los 68 (antes, 2156)
     - fix(canon): Videla III entrega el poder en 2168 y en 2178 se lo supone vivo
-    - fix(canon): Monseñor Miguel maneja la Inquisición desde muchísimo antes de 2150; ni la fecha ni su edad real constan
+    - fix(canon): Monseñor Miguel maneja la Inquisición desde muchísimo antes de 2150; en público, ni la fecha ni su edad real constan
+    - feat(canon): dato secreto — Miguel llega a Dársena en 2080 para hacerse cargo de la Inquisición
+    - fix(canon): el Arzobispo Miguel de Córdoba, de 2061, no fue Papa
 
 - group: videla-iii-amigos
   priority: high
