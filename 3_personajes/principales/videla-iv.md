@@ -37,12 +37,12 @@ Hombre robusto de mediana edad, con los rasgos típicos de la elite militar cord
 
 ### Rol y Posición
 
-Heredero de la **Dinastía Videla**, que gobierna Córdoba desde mucho después de su reorganización de 2031. Es la cuarta generación. Su título oficial sigue siendo "Presidente" — se lo nombra *General Videla IV*, *Generalísimo*, *Comandante en Jefe*, pero nunca "Emperador", y nadie lo corona. La ironía es exacta: **la figura es la del Emperador; el papel que firma es el de un funcionario electo**. Nadie en la Confederación lo diría en voz alta, pero todos actúan en consecuencia.
+Heredero de la **Dinastía Videla**, que gobierna Córdoba desde 2057, mucho después de su reorganización de 2031. Es la cuarta generación. Su título oficial sigue siendo "Presidente" — se lo nombra *General Videla IV*, *Generalísimo*, *Comandante en Jefe*, pero nunca "Emperador", y nadie lo corona. La ironía es exacta: **la figura es la del Emperador; el papel que firma es el de un funcionario electo**. Nadie en la Confederación lo diría en voz alta, pero todos actúan en consecuencia.
 
 ### La dinastía
 
-- **Videla I**: de él casi no se sabe nada, salvo que gobernó Córdoba, ya muy veterano y muchísimo después de 2031.
-- **Videla II**: toma la gobernación de la inmensa Córdoba y muere temprano.
+- **Videla I**: de él casi no se sabe nada, salvo que gobernó Córdoba entre 2057 y 2061, ya muy veterano.
+- **Videla II**: toma la gobernación de la inmensa Córdoba en 2061, pone la fuerza detrás del [[1_trasfondo/codex/anatema-mecanico|Anatema]] y muere temprano.
 - **Videla III, el Religioso**: tiene el reinado más largo y reivindica a su padre. Forja los lazos con la Iglesia y el poder militar de los que sale la idea de la Confederación. Sus últimos años son sangrientos.
 - **Videla IV**: toma el poder en 2168.
 

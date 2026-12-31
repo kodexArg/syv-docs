@@ -35,7 +35,7 @@ Durante décadas mantuvo "fuerte hipótesis de conflicto" con los restos de Buen
 
 Estableció diálogos estratégicos con Mendoza, la otra potencia cuyana que controlaba el agua de los Andes. Con Chile fragmentado y Brasil convertido en constelación de ciudades-estado, Córdoba consolidó su hegemonía terrestre del cono sur.
 
-La **dinastía Videla** llegó mucho después, con la ciudad ya hecha. Desde entonces, cuatro generaciones han gobernado con autoritarismo centrado en tres pilares: producción industrial como mandamiento divino, seguridad interna como obsesión paranoica, expansión de influencia como destino manifiesto.
+La **dinastía Videla** llegó mucho después, en 2057, con la ciudad ya hecha. Desde entonces, cuatro generaciones han gobernado con autoritarismo centrado en tres pilares: producción industrial como mandamiento divino, seguridad interna como obsesión paranoica, expansión de influencia como destino manifiesto.
 
 Es miembro clave de la Confederación Argentina. Pero su relación con Dársena es matrimonio forzado. Rivalidad estratégica disfrazada de alianza. Ambas compiten por hegemonía política y militar. Córdoba controla Ejército y Fuerza Aérea. Dársena controla la Armada y el dogma religioso. Se necesitan. Se odian. Funcionan.
 
