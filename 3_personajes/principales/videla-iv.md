@@ -43,7 +43,7 @@ Heredero de la **Dinastía Videla**, que gobierna Córdoba desde 2057, mucho des
 
 - **Videla I**: de él casi no se sabe nada, salvo que gobernó Córdoba entre 2057 y 2061, ya muy veterano.
 - **Videla II**: toma la gobernación de la inmensa Córdoba en 2061, pone la fuerza detrás del [[1_trasfondo/codex/anatema-mecanico|Anatema]] y muere temprano, hacia 2090.
-- **Videla III, el Religioso** (nacido ~2072): tiene el reinado más largo, desde ~2090, cuando tenía 18 años, hasta 2168, a los 96. Reivindica a su padre. Es amigo de [[3_personajes/principales/monseñor-miguel|Monseñor Miguel]] y del cardenal [[3_personajes/principales/sumo-pontifice|Estanislao Máquez]], que todavía no era Papa. Forja los lazos con la Iglesia y el poder militar de los que sale la idea de la Confederación. Sus últimos años son sangrientos. En 2168 le entrega el poder a su hijo; en 2178 se lo supone vivo, con 106 años.
+- **Videla III, el Religioso** (nacido ~2072): tiene el reinado más largo, desde ~2090, cuando tenía 18 años, hasta 2168, a los 96. Reivindica a su padre. Es amigo de [[3_personajes/principales/monseñor-miguel|Monseñor Miguel]] y del cardenal [[3_personajes/principales/sumo-pontifice|Estanislao Máquez]], que todavía no era Papa. Forja los lazos con la Iglesia y el poder militar de los que sale [[1_trasfondo/facciones/confederacion-argentina#El origen|la idea de la Confederación]]. Sus últimos años son sangrientos. En 2168 le entrega el poder a su hijo; en 2178 se lo supone vivo, con 106 años.
 - **Videla IV**: recibe el poder de su padre en 2168.
 
 ### El alcance de su autoridad

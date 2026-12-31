@@ -26,6 +26,8 @@ related:
 - '[[2_atlas/ciudades/fuerte-san-martin/fuerte-san-martin|fuerte-san-martin]]'
 - '[[2_atlas/vestimenta|vestimenta]]'
 - '[[1_trasfondo/codex/uberismo|uberismo]]'
+- '[[1_trasfondo/cronologia|cronologia]]'
+- '[[3_personajes/principales/videla-iv|videla-iv]]'
 tags: []
 title: Confederación Argentina
 ---
@@ -33,6 +35,18 @@ title: Confederación Argentina
 # Confederación Argentina
 
 La **Confederación Argentina** es lo que quedó en pie cuando el mundo viejo se apagó: cinco ciudades-fortaleza que en 2161 se juntaron no por amor sino por espanto, y que hoy sostienen entre todas un cielo de plomo. No es una nación en el sentido antiguo —no tiene las fronteras que un mapa escolar dibujaría—, sino una franja estrecha de tierra dominada entre dos vecindades que la desprecian. Vista desde adentro es un imperio en potencia que la [[1_trasfondo/codex/constitucion-argentina|Constitución]] jura extender palmo a palmo; vista desde afuera, con honestidad de archivista, es una banda angosta que se aferra a lo que puede defender.
+
+## El origen
+
+Antes de 2161 nadie era confederado. Se era de Córdoba, que se llamaba a sí misma República Autónoma; se era de Dársena, de Mendoza o de Fuerte San Martín. Desde la [[1_trasfondo/hitos/2031-la-fragmentacion-de-argentina|Fragmentación]] cada ciudad tenía su ejército, su comida y sus enemigos, y casi siempre el enemigo era la ciudad de al lado.
+
+Hubo, eso sí, un antepasado. En la década de 2060, con el [[1_trasfondo/codex/anatema-mecanico|Anatema]] recién proclamado, la aristocracia de [[2_atlas/ciudades/darsena/darsena|Dársena]] le cedió el poder a una alianza entre el Ejército de Córdoba y la Iglesia. No tuvo nombre ni bandera. Era un entendimiento entre dos poderes, no un Estado.
+
+El que hizo de aquel entendimiento una idea fue [[3_personajes/principales/videla-iv|Videla III, el Religioso]]. Gobernó Córdoba desde alrededor de 2090 y pasó décadas atando a la Iglesia con el poder militar. La [[1_trasfondo/codex/constitucion-argentina|Constitución]] llama a esa atadura «Matrimonio Indisoluble», y calla quién ofició la boda. También invoca el mandato de un «Concilio Ecuménico del '21» sin decir de qué siglo. Yo leo 2121, el año siguiente al de la Basílica terminada: la Iglesia habría mandado la unión cuarenta años antes de que las ciudades se animaran a firmarla.
+
+La firmaron en 2161, y se la llama **Pacto de Unión**. Fueron tres: Córdoba, Dársena y Fuerte San Martín, agotadas de odiarse, con el mismo miedo a las máquinas y la misma marea de migrantes en las puertas. Mendoza, que se había apartado, se sumó al poco tiempo. Entre las cuatro volvieron a fundar San Luis, y así fueron cinco. De la firma misma no conservo ni el acta ni la lista de los presentes.
+
+Siete años después, aquel país recién nacido se estrelló contra el sur en la [[1_trasfondo/hitos/2168-la-zanja-de-alsina|Zanja de Alsina]]. Ahí averiguó hasta dónde llegaba.
 
 ## La Bandera y la Franja
 
@@ -51,7 +65,7 @@ San Luis merece una nota, porque su geografía prueba que la franja no es un acc
 
 ## La Ruta 40
 
-Si la franja tiene un pulso comercial que la conecte con lo que hay más allá de sus columnas, ese pulso late por una sola arteria: la **Ruta 40**. Ha quedado como la única vía que marca el comercio terrestre de largo aliento, la cuerda tendida a lo largo del pie de la cordillera por la que suben y bajan los bienes que ningún barco puede llevar. Pero la arteria pasa por [[2_atlas/ciudades/mendoza/mendoza|Mendoza]], y el paso mendocino está envuelto en disputas permanentes, lo que lo convierte —más que en un camino— en una zona de contrabando. Mendoza no está realmente dentro de la Confederación: entra y sale del pacto según le conviene, cobra su peaje al que pasa y da la espalda cuando no le rinde. Los [[1_trasfondo/facciones/caudillos-del-norte|Caudillos del Norte]] comercian con los señores del sur únicamente por esta arteria; cuando un fardo del norte llega a manos del Rojo, casi con seguridad cruzó la Ruta 40 y pagó su diezmo en el paso disputado de Mendoza. Quien controla ese cuello de piedra no controla la franja, pero sí le aprieta la garganta.
+Si la franja tiene un pulso comercial que la conecte con lo que hay más allá de sus columnas, ese pulso late por una sola arteria: la **Ruta 40**. Ha quedado como la única vía que marca el comercio terrestre de largo aliento, la cuerda tendida a lo largo del pie de la cordillera por la que suben y bajan los bienes que ningún barco puede llevar. Pero la arteria pasa por [[2_atlas/ciudades/mendoza/mendoza|Mendoza]], y el paso mendocino está envuelto en disputas permanentes, lo que lo convierte —más que en un camino— en una zona de contrabando. Mendoza firmó el pacto, pero en los hechos entra y sale de él según le conviene, cobra su peaje al que pasa y da la espalda cuando no le rinde. Los [[1_trasfondo/facciones/caudillos-del-norte|Caudillos del Norte]] comercian con los señores del sur únicamente por esta arteria; cuando un fardo del norte llega a manos del Rojo, casi con seguridad cruzó la Ruta 40 y pagó su diezmo en el paso disputado de Mendoza. Quien controla ese cuello de piedra no controla la franja, pero sí le aprieta la garganta.
 
 ## Economía: la franja alimenta más de lo que come
 
