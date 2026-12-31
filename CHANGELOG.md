@@ -1,6 +1,11 @@
 # Changelog
 
 ## [Unreleased]
+- group: videla-iii-amigos
+  priority: high
+  changes:
+    - feat(canon): Videla III gobierna de ~2090 a 2168, hasta los 96, y es amigo de Monseñor Miguel y del Papa Estanislao III
+
 - group: videla-i-casi-desconocido
   priority: high
   changes:

@@ -143,6 +143,7 @@ En el archivo secreto, bajo triple sello, Estanislao mantiene un documento que e
 ## Conexiones Importantes
 
 - **Monseñor Miguel**: Su rival nominal, superior en poder de facto
+- **[[3_personajes/principales/videla-iv|Videla III, el Religioso]]**: Fue su amigo. Gobernaba Córdoba cuando Estanislao llegó al Papado, en 2156
 - **Curia Romana**: Consejo de cardenales que lo asesora (pero tiene autoridad nominal)
 - **Dársena (Gobierno)**: Comparte control civil con la Armada Argentina
 - **[[3_personajes/principales/damian-diconte|Damián DiConte]]**: El detective cuyas evidencias podrían significar conflicto entre Papado y Ejército
