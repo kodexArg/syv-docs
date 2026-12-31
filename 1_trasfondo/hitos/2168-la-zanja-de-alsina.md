@@ -10,7 +10,7 @@ entidad: hito
 estado: canon
 fecha: 2168
 folder: 1_trasfondo/hitos
-region: Sur
+region: Argentina, Sur
 related:
 - '[[1_trasfondo/cronologia|cronologia]]'
 - '[[2_atlas/ciudades/bahia-blanca/bahia-blanca|bahia-blanca]]'
@@ -45,7 +45,7 @@ En 2168 la guerra llegó a la ciudad. La Confederación y el Ejército Rojo se e
 
 ## Lo que no está asentado
 
-El Archivo guarda cuatro finales, y no hay legajo que desmienta a los otros tres:
+El Archivo guarda cuatro finales, y ningún legajo alcanza para desmentir a ninguno:
 
 - Que las Milicias conservaron la ciudad y quedaron como árbitros, en paz con los dos.
 - Que las Milicias conservaron la ciudad y le cerraron las puertas a quien las había agredido.

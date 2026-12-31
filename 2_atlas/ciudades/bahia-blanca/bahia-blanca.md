@@ -7,7 +7,7 @@ alcance: publico
 estado: canon
 aliases:
   - Bahía Blanca
-region: Sur
+region: Argentina, Sur
 tags: []
 related:
   - "[[1_trasfondo/hitos/2168-la-zanja-de-alsina|2168-la-zanja-de-alsina]]"

@@ -1,6 +1,6 @@
 ---
 title: Ciudades
-description: Las ciudades-fortaleza donde la humanidad sobrevive en la Confederación Argentina
+description: Las ciudades-fortaleza donde la humanidad sobrevive en la Confederación Argentina y en sus fronteras
 folder: 2_atlas/ciudades
 ---
 
@@ -16,6 +16,6 @@ Aquí se cartografían las urbes que resisten la inundación perpetua: muros que
 - [[2_atlas/ciudades/san-luis/san-luis|san-luis]] — ciudad intermedia del corredor interior
 - [[2_atlas/ciudades/fuerte-san-martin/fuerte-san-martin|fuerte-san-martin]] — bastión fronterizo en el norte
 
-## Fuera de la Confederación
+## En disputa
 
 - [[2_atlas/ciudades/bahia-blanca/bahia-blanca|bahia-blanca]] — ciudad-puerto del sur, disputada en la batalla de 2168
