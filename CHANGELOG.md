@@ -1,6 +1,14 @@
 # Changelog
 
 ## [Unreleased]
+- group: zanja-de-alsina-2168
+  priority: high
+  changes:
+    - feat(canon): hito `2168-la-zanja-de-alsina` — batalla por Bahía Blanca (final abierto, cuatro resultados) y frontera de 2169 definida por Videla IV; la guerra sigue
+    - feat(canon): ficha `bahia-blanca` — cuna del Ejército del Sur, ciudad autárquica desde 2150, Milicias neutrales
+    - fix(canon): ejercito-rojo, franja-de-alsina, confederacion-argentina, fuerzas-armadas, 2178-actualidad y cronologia — frontera de 2169 sobre la Zanja, sin paz firmada; Bahía Blanca deja de ser bastión rojo en 2178 y su dueño queda abierto
+    - fix(personajes): videla-iv — define la frontera en 2169
+
 - group: disable-markdown-vault-and-codebase-cmp
   priority: high
   changes:

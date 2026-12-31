@@ -21,6 +21,7 @@ related:
   - "[[1_trasfondo/hitos/2039-el-meteorito-de-buenos-aires|2039-el-meteorito-de-buenos-aires]]"
   - "[[1_trasfondo/hitos/2057-el-pico-y-la-caida|2057-el-pico-y-la-caida]]"
   - "[[1_trasfondo/hitos/2080-la-decada-de-los-bumers|2080-la-decada-de-los-bumers]]"
+  - "[[1_trasfondo/hitos/2168-la-zanja-de-alsina|2168-la-zanja-de-alsina]]"
 tags: []
 ---
 
@@ -274,6 +275,14 @@ Comenzaban los años anárquicos, y faltaría mucho más para que la [[1_trasfon
 ## 2161-2178: La Confederación Argentina
 
 Y así llegamos a la formación de la Confederación. En 2161, tres ciudades-estado —Córdoba, Fuerte San Martín y Ciudad Dársena—, agotadas de odiarse, decidieron unirse bajo el miedo común a la tecnología y la presión de migrantes que llegaban desde las fronteras. No fue un matrimonio por amor, sino por espanto. Al poco tiempo, Mendoza se sumó al pacto. Entre las cuatro, re-fundaron y recuperaron San Luis, ciudad que había quedado despoblada durante la Edad Oscura, convirtiéndola en la quinta columna de la Confederación.
+
+### 2168-2169: La Zanja de Alsina (hito)
+
+En el sur, la Confederación tiene su guerra. En 2168 peleó con el [[1_trasfondo/facciones/ejercito-rojo|Ejército Rojo]] por [[2_atlas/ciudades/bahia-blanca/bahia-blanca|Bahía Blanca]], una ciudad autárquica que no era de ninguno de los dos y que había sido la cuna del Rojo. De quién quedó la ciudad, los legajos no se ponen de acuerdo. En 2169, con ella o sin ella, Videla IV definió la Zanja de Alsina como frontera con los líderes revolucionarios del sur. No fue el final de la guerra, que sigue, ni de la reivindicación, que llega hasta las Malvinas.
+
+*Ver hito completo: [[1_trasfondo/hitos/2168-la-zanja-de-alsina|2168-la-zanja-de-alsina]]*
+
+### La Confederación de hoy
 
 Hoy, cinco ciudades sostienen este cielo de plomo:
 "Córdoba", la capital del acero y la sangre, con sus treinta millones de almas y su dictadura militar hereditaria. Corazón continental de la Confederación.
