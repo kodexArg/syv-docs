@@ -77,7 +77,7 @@ Pero Cuyo sobrevivió.
 
 ### 2061-2100: Bajo el Radar
 
-Con la Confederación Argentina formada en 2061, se decidió política de dejar universidades provinciales en relativa paz. La Iglesia tenía UPA en Dársena. El Ejército tenía UNC en Córdoba. ¿Para qué perseguir pequeña universidad en Mendoza?
+Tras el Anatema de 2061, se decidió política de dejar universidades provinciales en relativa paz. La Iglesia tenía UPA en Dársena. El Ejército tenía UNC en Córdoba. ¿Para qué perseguir pequeña universidad en Mendoza?
 
 La política de benign neglect permitió a Cuyo desarrollar peculiaridad: era libre. No libre en sentido absoluto—la censura eclesiástica existía—pero libre comparado a otras instituciones.
 

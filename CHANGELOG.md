@@ -1,6 +1,15 @@
 # Changelog
 
 ## [Unreleased]
+- group: barrido-de-contradicciones
+  priority: high
+  changes:
+    - fix(canon): la Confederación nace en 2161 — corregidas las menciones anteriores (anatema-mecanico, darsena, mendoza, san-luis, universidades, los-remanentes)
+    - fix(canon): Miguel ya manejaba la Inquisición en 2089 (los-remanentes); la Madre Superiora dirige el Faro, bajo su autoridad
+    - fix(canon): el puesto de Gobernador Militar nace en 2155 bajo Videla III
+    - fix(canon): el mar es dominio pirata (darsena); Río Negro queda al sur de la frontera (los-rezagos)
+    - fix(canon): prohibición de criptografía en Mendoza, 2089 (antes, 1989)
+
 - group: miguel-y-estanislao-fechas
   priority: high
   changes:

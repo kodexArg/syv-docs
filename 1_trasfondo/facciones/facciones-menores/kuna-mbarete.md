@@ -87,7 +87,7 @@ Durante cinco siglos, el linaje de Arapy sobrevivió en secreto. A través de in
 
 Y volvieron. No con armaduras de hierro, sino con circuitos y metal. No con la cruz, sino con la Singularidad. Pero la esencia era la misma: cáscaras vacías sin alma, el Ména moderno que pretende esclavizar el alma. La máquina no es simplemente tecnología corrupta: es la forma contemporánea del Ambue, lo extraño absoluto que anula el equilibrio.
 
-Cuando el Anatema Mecánico devoró el mundo en 2024, las Kuña Mbareté lo vieron como la confirmación de una profecía de quinientos años. El ciclo se había completado. Los *Ñe'ẽ'ỹva* habían regresado.
+Cuando la máquina devoró el mundo en 2024, las Kuña Mbareté lo vieron como la confirmación de una profecía de quinientos años. El ciclo se había completado. Los *Ñe'ẽ'ỹva* habían regresado.
 
 #### El Año 2178: Las Herederas del Silencio
 
@@ -206,7 +206,7 @@ Las Kuña Mbareté no son simples asesinas; son guardianas de una cosmogonía de
 **Ména**: Término guaraní reducido en el habla común a "esposo", pero que en la doctrina de las Kuña Mbareté designa al Amo y al Corrupto, aquel que pretende la propiedad del alma. Se manifiesta en tres formas históricas:
 - Primer Ména (1542-1824): El conquistador español
 - Segundo Ména (1824-2024): El Estado-nación moderno
-- Tercer Ména (2024-presente): La máquina del Anatema
+- Tercer Ména (2024-presente): La máquina
 
 **Ñe'ẽ'ỹva**: "Sin alma/palabra". Los seres vacíos: máquinas, demonios, o humanos que han perdido su conexión con lo sagrado.
 

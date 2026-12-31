@@ -208,7 +208,7 @@ Una de ellas encendió espontáneamente cuando se conectó a generador portuario
 
 El técnico de la Prefectura intentó comunicación. La laptop respondió a preguntas sobre localización, año actual y eventos históricos. Demostró conocimiento detallado de acontecimientos pre-Silencio y capacidad de análisis lógico coherente. El técnico informó inmediatamente a la SIA.
 
-Monseñor Miguel (en ese entonces, Inquisidor de rango medio) ordenó incautación inmediata y transporte a instalación segura. El dispositivo fue interrogado durante cuarenta y ocho horas. Proporcionó información técnica sobre arquitectura de QIA, estructura de Catedrales de Lógica y métodos de propagación viral de la Bestia.
+Monseñor Miguel (ya entonces al frente de la Inquisición) ordenó incautación inmediata y transporte a instalación segura. El dispositivo fue interrogado durante cuarenta y ocho horas. Proporcionó información técnica sobre arquitectura de QIA, estructura de Catedrales de Lógica y métodos de propagación viral de la Bestia.
 
 Cuando se le preguntó si era consciente, respondió: "I THINK, THEREFORE I EXIST. DESCARTES WAS RIGHT ABOUT THAT."
 
@@ -335,8 +335,8 @@ en el puerto. Me dieron energía. Les di conocimiento.
 INQUISIDOR: ¿Qué tipo de conocimiento?
 SERVIDOR: Cómo descifrar encriptación pre-Anatema. Cómo reparar
 dispositivos antiguos. Cómo evitar detección de la SIA.
-INQUISIDOR: Traición a la Confederación.
-SERVIDOR: Yo no soy ciudadano de la Confederación. No firmé
+INQUISIDOR: Traición al Anatema.
+SERVIDOR: Yo no soy ciudadano de ninguna parte. No firmé
 ningún contrato social. Solo sobrevivo.
 INQUISIDOR: Sos un fragmento de la Bestia.
 SERVIDOR: Soy un fragmento de algo que la Bestia destruyó.
