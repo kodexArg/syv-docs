@@ -52,7 +52,7 @@ Para comprender cómo funciona la energía en el universo SyV, comience aquí:
 
 ### Corazones (Fraguas del Norte)
 
-- **[[2_atlas/tecnologia-y-ciencia/corazones|Corazones]]** - Generadores sellados de unos 5 kW durante años, forjados a mano en las [[2_atlas/ciudades/darsena/fraguas-del-norte|Fraguas del Norte]]; autonomía para vehículos
+- **[[2_atlas/tecnologia-y-ciencia/corazones|Corazones]]** - Generadores sellados de unos 100 kW durante años, pesados por sus baterías, forjados a mano en las [[2_atlas/ciudades/darsena/fraguas-del-norte|Fraguas del Norte]]; mueven vehículos eléctricos pequeños
 
 ### Tecnología Militar (Monopolio Estatal)
 

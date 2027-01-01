@@ -4,8 +4,8 @@ folder: 2_atlas/tecnologia-y-ciencia
 description: 'Generadores sellados del tamaño de una caja, los más grandes que tolera la
   Inquisición, forjados a mano en las Fraguas del norte de Dársena. Una almendra de
   aleación cargada de deuterio da calor lento durante años; las venas lo vuelven corriente
-  sin silicio y dos riñones de sal la guardan y la entregan a 48V. Dan autonomía a los
-  vehículos en las largas distancias de la Confederación.'
+  sin silicio y dos riñones de sal la guardan y la entregan a 48V. Dan unos 100 kW;
+  pesados por sus baterías, sirven a vehículos eléctricos pequeños.'
 entidad: objeto
 alcance: publico
 estado: canon
@@ -31,7 +31,7 @@ Un **Corazón** es una caja sellada de bronce, la más grande que la [[1_trasfon
 
 ## Por qué existen
 
-Las [[2_atlas/tecnologia-y-ciencia/baterias|baterías de arena y sal]] son pesadas, pierden casi la mitad de lo que guardan y tardan horas en cargar. Alcanzan para la ciudad, pero no para cruzar la Confederación. Las [[2_atlas/tecnologia-y-ciencia/celdas-radionuclidos|celdas de Americio-241]] duran décadas, pero dan un hilito de potencia. Los combustibles líquidos son monopolio militar. Entre Dársena y el sur hay cientos de kilómetros de camino sin red. El Corazón llena ese hueco: un vehículo que lo lleva puede andar días lejos de cualquier Nodo.
+Las [[2_atlas/tecnologia-y-ciencia/baterias|baterías de arena y sal]] son pesadas, pierden casi la mitad de lo que guardan y tardan horas en cargar. Alcanzan para la ciudad, pero no para cruzar la Confederación. Las [[2_atlas/tecnologia-y-ciencia/celdas-radionuclidos|celdas de Americio-241]] duran décadas, pero dan un hilito de potencia. Los combustibles líquidos son monopolio militar. Entre Dársena y el sur hay cientos de kilómetros de camino sin red. El Corazón llena ese hueco: un vehículo eléctrico pequeño que lo lleva puede andar días lejos de cualquier Nodo.
 
 ## Cómo es por dentro
 
@@ -43,7 +43,7 @@ Las [[2_atlas/tecnologia-y-ciencia/baterias|baterías de arena y sal]] son pesad
 
 ## Lo que rinde y cómo muere
 
-Un Corazón da **unos 5 kW continuos durante años**. Con el tiempo, el helio que nace de cada fusión se acumula dentro de la red del metal y la raja. La almendra se apaga de a poco y el Corazón vuelve a Dársena, donde las Fraguas lo desarman y lo **reforjan**. Nadie fuera de las Fraguas sabe abrir uno; un Corazón forzado es un Corazón muerto.
+Un Corazón da **alrededor de 100 kW** durante años, lo que permite la tecnología de la Confederación. No es liviano: la almendra, el blindaje y sobre todo los riñones de sal lo vuelven **bastante pesado**. Por eso no mueve camiones grandes ni trenes: sirve para **vehículos eléctricos pequeños**. Con el tiempo, el helio que nace de cada fusión se acumula dentro de la red del metal y la raja. La almendra se apaga de a poco y el Corazón vuelve a Dársena, donde las Fraguas lo desarman y lo **reforjan**. Nadie fuera de las Fraguas sabe abrir uno; un Corazón forzado es un Corazón muerto.
 
 ## Ante la ley y el Anatema
 
