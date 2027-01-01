@@ -50,6 +50,10 @@ Para comprender cómo funciona la energía en el universo SyV, comience aquí:
 - **[[2_atlas/tecnologia-y-ciencia/sistemas-energeticos|Sistemas Energéticos → Baterías de Arena y Sal]]** - Bajo costo, voluminosas, baja eficiencia (~40% pérdida)
 - **[[2_atlas/tecnologia-y-ciencia/electricidad|Electricidad → Baterías y Almacenamiento]]** - Especificaciones técnicas completas de baterías civiles
 
+### Corazones (Fraguas del Norte)
+
+- **[[2_atlas/tecnologia-y-ciencia/corazones|Corazones]]** - Generadores sellados de unos 100 kW durante años, pesados por sus baterías, forjados a mano en las [[2_atlas/ciudades/darsena/fraguas-del-norte|Fraguas del Norte]]; mueven vehículos eléctricos pequeños
+
 ### Tecnología Militar (Monopolio Estatal)
 
 - **[[2_atlas/tecnologia-y-ciencia/celdas-radionuclidos|Celdas de Radionúclidos]]** - Americio-241, 48V DC estables, 432 años de duración, monopolio SIA

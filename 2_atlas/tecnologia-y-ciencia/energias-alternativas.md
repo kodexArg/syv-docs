@@ -91,6 +91,7 @@ Córdoba ha desarrollado un modelo de generación energética completamente dife
 - Dársena usa **fusión** (colisión de elementos ligeros)
 - Fisión: tecnología reproducible (Córdoba entiende cómo construir reactores nuevos)
 - Fusión: tecnología irreproducible (Dársena no puede replicar sus reactores)
+- Excepción parcial: Dársena no sabe hacer reactores, pero sus [[2_atlas/ciudades/darsena/fraguas-del-norte|Fraguas del Norte]] forjan los [[2_atlas/tecnologia-y-ciencia/corazones|Corazones]], generadores sellados que funden átomos dentro de un metal, sin plasma
 
 **Paradoja geopolítica**: Dársena tiene tecnología superior pero es prisionera de su superioridad. Córdoba tiene tecnología inferior pero posee libertad real.
 
