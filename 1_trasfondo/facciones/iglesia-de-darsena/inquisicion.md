@@ -15,6 +15,7 @@ tags: []
 related:
   - "[[1_trasfondo/facciones/iglesia-de-darsena/iglesia|iglesia]]"
   - "[[1_trasfondo/facciones/iglesia-de-darsena/exorcistas|exorcistas]]"
+  - "[[1_trasfondo/facciones/iglesia-de-darsena/hermanas-de-batalla|hermanas-de-batalla]]"
   - "[[1_trasfondo/facciones/facciones-menores/arpistas|arpistas]]"
   - "[[1_trasfondo/facciones/facciones-menores/los-criptografos|los-criptografos]]"
   - "[[1_trasfondo/facciones/facciones-menores/los-hackers|los-hackers]]"
@@ -68,6 +69,8 @@ Un proceso inquisitorial no lo lleva un solo hombre con una vela: lo lleva una b
 - **Notario de Secretos** — registra todo, meticulosamente. La burocracia es la memoria del terror: gracias a él se conservan los sumarios enteros.
 - **Médico del Tribunal** — presente obligatoriamente durante el tormento, con potestad de detenerlo. Su función no es la piedad: es que el instrumento no falle antes de tiempo.
 - **Familiares** — los informantes. No son parientes pese al nombre: es una red civil infiltrada en todos los estratos, que exige linaje impecable para ingresar y que paga con exención de impuestos y prebendas sociales. Tu vecino puede ser un Familiar y vos no lo sabés.
+
+Fuera del proceso, la SIA tiene su propio brazo de guerra: las [[1_trasfondo/facciones/iglesia-de-darsena/hermanas-de-batalla|Hermanas de Batalla]].
 
 ## Las garantías, y por qué son lo peor
 

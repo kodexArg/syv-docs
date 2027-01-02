@@ -1,6 +1,12 @@
 # Changelog
 
 ## [Unreleased]
+- group: hermanas-de-batalla
+  priority: high
+  changes:
+    - feat(canon): hermanas-de-batalla — ficha nueva: todas iguales y siempre especialistas en guardia personal; obedecen al suboficial de su escuadra con límites que fijan ellas; las custodes son el único escalafón reconocible y, en la guardia de una plana mayor, solo responden a la Priora
+    - docs(canon): enlazada desde inquisicion y sor-sofia
+
 - group: origen-de-la-confederacion
   priority: high
   changes:
